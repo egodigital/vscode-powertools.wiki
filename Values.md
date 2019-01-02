@@ -70,7 +70,7 @@ You can define the value directly or define an object that supports the followin
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `if` | (JavaScript) Code that checks if value is available or not. | no |
+| `if` | (JavaScript) Code that checks if value is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `platforms` | A list of one or more platform IDs, where the value should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `type` | The type. Current supports: `code` and `static`. Default: `static` | no |
 
