@@ -207,11 +207,11 @@ s. [app.js](https://github.com/egodigital/vscode-powertools/blob/master/src/res/
 
 ##### ego_apply_highlight( selector )
 
-Applies syntax highlighting to the elements of the current selector.
+Applies [syntax highlighting](https://highlightjs.org/) to the elements of the current selector.
 
 ##### ego_from_markdown( markdown, tag? )
 
-Creates an element from Markdown.
+Creates an element from [Markdown](https://github.com/showdownjs/showdown).
 
 ##### ego_is_nil( val )
 
