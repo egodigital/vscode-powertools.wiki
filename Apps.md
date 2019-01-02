@@ -201,6 +201,8 @@ Now you should be able to open the app by pressing `F1`, selecting `Power Tools:
 
 ### Web View
 
+s. [app.js](https://github.com/egodigital/vscode-powertools/blob/master/src/res/js/app.js)
+
 #### Functions
 
 ##### ego_apply_highlight( selector )
