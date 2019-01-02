@@ -48,26 +48,8 @@ for (let workspaceName in $workspaces) {
     // 'WS' is a 'WorkspaceInfo' instance
     // or an array of it, if there are at least 2
     // workspaces with the same name
-    // s. below
-}
-```
-
-#### WorkspaceInfo
-
-```typescript
-interface WorkspaceInfo {
-    /**
-     * The zero based index.
-     */
-    index: number;
-    /**
-     * The name of the workspace.
-     */
-    name: string;
-    /**
-     * The root path.
-     */
-    rootPath: string;
+    // 
+    // s. https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspaceinfo.html
 }
 ```
 
