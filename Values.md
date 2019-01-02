@@ -62,7 +62,17 @@ exports.execute = async (args) => {
 | `tempDir` | The path of the directory with temp files. |
 | `userName` | The user's name. |
 
-Also all environment variables of will be available as (global) values.
+Also all environment variables of the current process will be available as (global) values.
+
+#### Workspace values
+
+| Name | Description |
+| ---- | ----------- |
+| `workspaceId` | The ID of the workspace. |
+| `workspaceIndex` | The zero based index of the [workspace folder](https://code.visualstudio.com/api/references/vscode-api#WorkspaceFolder). |
+| `workspaceName` | The name of the [workspace folder](https://code.visualstudio.com/api/references/vscode-api#WorkspaceFolder). |
+| `workspaceRoot` | The root path of the workspace. |
+| `workspaceUri` | The [URI](https://code.visualstudio.com/api/references/vscode-api#Uri) of the [workspace folder](https://code.visualstudio.com/api/references/vscode-api#WorkspaceFolder). |
 
 ### Settings
 
