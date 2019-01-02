@@ -1,0 +1,204 @@
+# [Home](Home) :: Events
+
+The extension makes it possible to run tasks, like scripts, on specific events.
+
+Create an `events` section to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entry:
+
+```json
+{
+    "ego.power-tools": {
+        "events": [
+            {
+                "type": "file.changed",
+                "files": [ "**/*.txt" ],
+                "exclude": [ "/test2.txt" ],
+                "action": {
+                    "script": "my_event.js",
+                    "type": "script"
+                }
+            }
+        ]
+    }
+}
+```
+
+For that example, create a `my_event.js` file in your `.vscode` folder and use the following skeleton:
+
+```javascript
+exports.execute = async (args) => {
+    const path = require('path');
+    const vscode = args.require('vscode');
+
+    vscode.window.showInformationMessage(
+        `The following file has changed: ${ 
+            path.relative(
+                __dirname + '/..',
+                args.file.fsPath
+            )
+         }`
+    );
+};
+```
+
+![demo-events.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-events.gif)
+
+### Settings
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `if` | (JavaScript) Code that checks if event is available or not. | no |
+| `platforms` | A list of one or more platform IDs, where the event should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
+| `type` | The type. Current supports: `file.changed`, `file.created`, `file.deleted` and `file.saved`. Default: all | no |
+
+#### type
+
+##### file.changed
+
+A file has been changed.
+
+```javascript
+{
+    "ego.power-tools": {
+        "events": [
+            {
+                "type": "file.changed",
+                "files": [ "**/*.txt" ],
+                "exclude": [ "/test2.txt" ],
+                "action": {
+                    "script": "my_event.js",
+                    "type": "script"
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `exclude`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+
+<sup>* supports [placeholders](Values)</sup>
+
+##### file.created
+
+A file has been created.
+
+```javascript
+{
+    "ego.power-tools": {
+        "events": [
+            {
+                "type": "file.created",
+                "files": [ "**/*.txt" ],
+                "exclude": [ "/test2.txt" ],
+                "action": {
+                    "script": "my_event.js",
+                    "type": "script"
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `exclude`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+
+<sup>* supports [placeholders](Values)</sup>
+
+##### file.deleted
+
+A file has been deleted.
+
+```javascript
+{
+    "ego.power-tools": {
+        "events": [
+            {
+                "type": "file.deleted",
+                "files": [ "**/*.txt" ],
+                "exclude": [ "/test2.txt" ],
+                "action": {
+                    "script": "my_event.js",
+                    "type": "script"
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `exclude`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+
+<sup>* supports [placeholders](Values)</sup>
+
+##### file.saved
+
+A file has been saved from the editor by user.
+
+```javascript
+{
+    "ego.power-tools": {
+        "events": [
+            {
+                "type": "file.saved",
+                "files": [ "**/*.txt" ],
+                "exclude": [ "/test2.txt" ],
+                "action": {
+                    "script": "my_event.js",
+                    "type": "script"
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `exclude`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+
+<sup>* supports [placeholders](Values)</sup>
+
+#### action
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `type` | The type. Current supports: `script`. Default: `script` | no |
+
+##### Scripts
+
+Runs a [Node.js](https://nodejs.org/) based script file.
+
+```javascript
+{
+    "ego.power-tools": {
+        "events": [
+            {
+                "type": "file.changed",
+                "files": [ "**/*.txt" ],
+                "exclude": [ "/test2.txt" ],
+                "action": {
+                    "script": "my_event.js",
+                    "type": "script"
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `options` | Options for the script. | no |
+| `script`<sup>*</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
+
+<sup>* supports [placeholders](Values)</sup>
