@@ -189,7 +189,7 @@ Now you should be able to open the app by pressing `F1`, selecting `Power Tools:
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
 | `description`<sup>*</sup> | A description of the app. | no |
-| `if` | (JavaScript) Code that checks if button is available or not. | no |
+| `if` | (JavaScript) Code that checks if button is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `name`<sup>*</sup> | The (display) name of the app. | no |
 | `options` | Options for the script. | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
