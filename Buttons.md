@@ -1,0 +1,114 @@
+# [Home](Home) :: Buttons
+
+Buttons can be used to run tasks, like scripts or shell commands, by user's click.
+
+Create a `buttons` section to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entry:
+
+```json
+{
+    "ego.power-tools": {
+        "buttons": [
+            {
+                "text": "Click me!",
+                "tooltip": "You run an awesome script by clicking that button!",
+                "action": {
+                    "type": "script",
+                    "script": "my_button.js"
+                }
+            }
+        ]
+    }
+}
+```
+
+For that example, create a `my_button.js` file in your `.vscode` folder and use the following skeleton:
+
+```javascript
+exports.execute = async (args) => {
+    const vscode = args.require('vscode');
+
+    vscode.window.showInformationMessage(
+        'Hey, you clicked me!'
+    );
+};
+```
+
+![demo-button.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-buttons.gif)
+
+## Settings
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `action` | The action to invoke. | yes |
+| `color`<sup>*</sup> | The RGB text color. | no |
+| `if` | (JavaScript) Code that checks if button is available or not. | no |
+| `isRight` | Display button one the right side or not. Default: `(false)` | no |
+| `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
+| `priority` | A (numeric) value that defines the priority, the button should be displayed with. | no |
+| `text`<sup>*</sup> | The (display) text. | no |
+| `tooltip`<sup>*</sup> | The tooltip text. | no |
+
+<sup>* supports [placeholders](Values)</sup>
+
+### action
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `type` | The type. Current supports: `script` and `shell`. Default: `shell` | no |
+
+#### Scripts
+
+Runs a [Node.js](https://nodejs.org/) based script file.
+
+```javascript
+{
+    "ego.power-tools": {
+        "buttons": [
+            {
+                "text": "Click me!",
+                "description": "You run an awesome script by clicking that button!",
+                "action": {
+                    "type": "script",
+                    "script": "my_button.js"
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `options` | Options for the script. | no |
+| `script`<sup>*</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
+
+<sup>* supports [placeholders](Values)</sup>
+
+#### Shell commands
+
+Runs a shell command.
+
+```javascript
+{
+    "ego.power-tools": {
+        "buttons": [
+            {
+                "text": "Run 'npm install'",
+                "tooltip": "Runs ''npm install' from '${workspaceRoot}'",
+                "action": {
+                    "type": "shell",
+                    "command": "npm install"
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `command`<sup>*</sup> | The command that should be run. | no |
+| `cwd`<sup>*</sup> | The working directory. Relative paths will be mapped to the workspace root folder. Default: (workspace root folder) | no |
+| `silent` | Do not write result to output. Default: `(true)` | no |
+
+<sup>* supports [placeholders](Values)</sup>
