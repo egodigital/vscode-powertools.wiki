@@ -48,7 +48,7 @@ exports.execute = async (args) => {
 
 Runs a [Node.js](https://nodejs.org/) based script file.
 
-```javascript
+```json
 {
     "ego.power-tools": {
         "startup": [
@@ -72,7 +72,7 @@ Runs a [Node.js](https://nodejs.org/) based script file.
 
 Runs a shell command.
 
-```javascript
+```json
 {
     "ego.power-tools": {
         "startup": [
