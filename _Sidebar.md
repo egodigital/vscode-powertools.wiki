@@ -2,6 +2,7 @@
   * [Apps](Apps)
   * [Buttons](Buttons)
   * [Commands](Commands)
+  * [Conditional Settings](Conditional Settings)
   * [Events](Events)
   * [Jobs](Jobs)
   * [Scripts](Scripts)
