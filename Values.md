@@ -197,27 +197,17 @@ Defines a static value.
 {
     "ego.power-tools": {
         "values": {
-            "myValue1": {
-                "value": "TM"
-            },
-            "myValue2": {
-                "value": 5979
-            },
-            "myValue3": {
-                "value": 23.979
-            },
-            "myValue4": {
-                "value": true
-            },
-            "myValue5": {
-                "value": [ 1, 2, 3 ]
-            },
-            "myValue6": {
+            "myArrayValue":  [ 1, 2, 3 ],
+            "myBooleanValue": true,
+            "myFloatValue": 23.979,
+            "myIntegerValue": 5979,
+            "myObjectValue": {
                 "value": {
                     "TM": 5979,
                     "MK": 23.979
                 }
-            }
+            },
+            "myStringValue": "TM"
         }
     }
 }
