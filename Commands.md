@@ -1,0 +1,60 @@
+# [Home](Home) :: Commands
+
+To enhance your editor, you can register custom [commands](https://code.visualstudio.com/api/references/commands), which can be used from anywhere in the editor, by using the [API](https://code.visualstudio.com/api/references/vscode-api), e.g.
+
+Create a `commands` section to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entry:
+
+```json
+{
+    "ego.power-tools": {
+        "commands": {
+            "myCommand": {
+                "script": "my_command.js",
+                "button": {
+                    "text": "Click here to start the command."
+                }
+            }
+        }
+    }
+}
+```
+
+For that example, create a `my_command.js` file in your `.vscode` folder and use the following skeleton:
+
+```javascript
+exports.execute = async (args) => {
+    const vscode = args.require('vscode');
+
+    vscode.window.showInformationMessage(
+        `Hello, from '${ args.command }'!`
+    );
+};
+```
+
+![demo-commands.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-commands.gif)
+
+## Settings
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `button` | Defines an optional button, which executes the command. | no |
+| `description` | A description for the command. | no |
+| `if` | (JavaScript) Code that checks if command is available or not. | no |
+| `name` | The (display) name for the GUI. | no |
+| `options` | Options for the script. | no |
+| `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
+| `script`<sup>*</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
+
+<sup>* supports [placeholders](Values)</sup>
+
+### button
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `color`<sup>*</sup> | The RGB text color. | no |
+| `isRight` | Display button one the right side or not. Default: `(false)` | no |
+| `priority` | A (numeric) value that defines the priority, the button should be displayed with. | no |
+| `text`<sup>*</sup> | The (display) text. | no |
+| `tooltip`<sup>*</sup> | The tooltip text. | no |
+
+<sup>* supports [placeholders](Values)</sup>
