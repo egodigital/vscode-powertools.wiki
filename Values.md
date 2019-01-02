@@ -40,6 +40,8 @@ exports.execute = async (args) => {
     const vscode = args.require('vscode');
 
     vscode.window.showInformationMessage(
+        // you also can use values / placeholders
+        // in all kind of scripts
         args.replaceValues('Now it is: ${currentTime}')
     );
 };
