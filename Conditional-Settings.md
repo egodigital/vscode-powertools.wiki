@@ -10,8 +10,8 @@ The following example, runs an `npm install` on [startup](https://github.com/ego
         "startup": [
             {
                 "command": "npm install",
-                "if": " !$fs.existsSync( $v['workspaceRoot'] + '/node_modules' ) ",
-                "type": "shell"
+
+                "if": " !$fs.existsSync( $v['workspaceRoot'] + '/node_modules' ) "
             }
         ]
     }
