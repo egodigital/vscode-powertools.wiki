@@ -37,7 +37,7 @@ All available [values](Values) as key/value pair.
 Can (also) access any [module of that extension](https://github.com/egodigital/vscode-powertools/blob/master/package.json).
 
 ```javascript
-$r('moment').utc().format('YYYY-MM-DD') === '1979-09-05'
+$r('moment')().format('YYYY-MM-DD') === '1979-09-05'
 ```
 
 ## Modules
