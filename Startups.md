@@ -38,7 +38,7 @@ exports.execute = async (args) => {
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `if` | (JavaScript) Code that checks if startup is available or not. | no |
+| `if` | (JavaScript) Code that checks if startup is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `platforms` | A list of one or more platform IDs, where the startup should be run on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `type` | The type. Currently supports: `script` and `shell`. Default: `shell` | no |
 
