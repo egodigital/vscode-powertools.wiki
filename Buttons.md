@@ -25,6 +25,9 @@ For that example, create a `my_button.js` file in your `.vscode` folder and use 
 
 ```javascript
 exports.execute = async (args) => {
+    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.buttonactionscriptarguments.html
+
+    // s. https://code.visualstudio.com/api/references/vscode-api
     const vscode = args.require('vscode');
 
     vscode.window.showInformationMessage(
