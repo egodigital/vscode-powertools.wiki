@@ -197,7 +197,7 @@ Defines a static value.
 {
     "ego.power-tools": {
         "values": {
-            "myArrayValue":  [ 1, 2, 3 ],
+            "myArrayValue": [ 1, 2, 3 ],
             "myBooleanValue": true,
             "myFloatValue": 23.979,
             "myIntegerValue": 5979,
