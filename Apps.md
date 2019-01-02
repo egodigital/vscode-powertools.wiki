@@ -72,6 +72,9 @@ For that example first create the `my_app.js` file in your `.vscode` folder and 
  * Is invoked on an event.
  */
 exports.onEvent = async (args) => {
+    // args => s. https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+
+    // s. https://code.visualstudio.com/api/references/vscode-api
     const vscode = args.require('vscode');
 
     switch (args.event) {
@@ -83,7 +86,6 @@ exports.onEvent = async (args) => {
                 // 'ego_on_loaded()' function
                 // in 'my_app.ejs'
 
-                // s. https://code.visualstudio.com/api/references/vscode-api
                 vscode.window.showInformationMessage(
                     'From WebView: ' + JSON.stringify(args.data.data, null, 2)
                 );
@@ -105,7 +107,9 @@ exports.onEvent = async (args) => {
  * This returns the title, which is displayed in the tab
  * of the web view.
  */
-exports.getTitle = () => {
+exports.getTitle = (args) => {
+    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+
     return "My app";
 };
 
@@ -113,6 +117,8 @@ exports.getTitle = () => {
  * This returns the HTML code for the body.
  */
 exports.getHtml = (args) => {
+    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+
     return args.renderFile(
         'my_app.ejs',
         {
