@@ -215,7 +215,7 @@ Creates an element from [Markdown](https://github.com/showdownjs/showdown).
 
 ##### ego_is_nil( val )
 
-Checks if a value is (null) or (undefined).
+Checks if a value is `null` or `undefined`.
 
 ##### ego_open_external_url( url, text )
 
@@ -223,4 +223,4 @@ Asks the user in Visual Studio Code, if an external URL should be opened.
 
 ##### ego_to_string( val )
 
-Converts a value to a string, which is NOT (null) or (undefined).
+Converts a value to a string, which is NOT `null` or `undefined`.
