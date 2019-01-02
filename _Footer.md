@@ -1,0 +1,1 @@
+<span style="display:block;text-align:center;">licensed under [GFDL](https://www.gnu.org/licenses/fdl.html) - &copy; [e.GO Digital GmbH](https://e-go-digital.com/)</span>
