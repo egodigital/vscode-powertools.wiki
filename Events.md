@@ -1,5 +1,3 @@
-# [Home](Home) :: Events
-
 The extension makes it possible to run tasks, like scripts, on specific events.
 
 Create an `events` section to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entry:
