@@ -102,6 +102,10 @@ exports.onEvent = async (args) => {
         case 'on.close':
             // the web view is going to be closed
             break;
+
+        case 'on.disposed':
+            // the web view has been disposed
+            break;
     }
 };
 
