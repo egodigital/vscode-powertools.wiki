@@ -130,7 +130,7 @@ exports.getHtml = (args) => {
 
 Then create the view file `my_app.ejs`:
 
-```ejs
+```html
 <div class="container">
   <h1><%= page_title %></h1>
 
