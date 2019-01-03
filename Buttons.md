@@ -1,5 +1,3 @@
-# [Home](Home) :: Buttons
-
 Buttons can be used to run tasks, like scripts or shell commands, by user's click.
 
 Create a `buttons` section to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entry:
