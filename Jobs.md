@@ -1,5 +1,3 @@
-# [Home](Home) :: Jobs
-
 Jobs can be used to run tasks, like scripts or shell commands, periodically.
 
 Create a `jobs` section to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entry:
