@@ -1,5 +1,3 @@
-# [Home](Home) :: Apps
-
 Apps are [Node.js based scripts](https://nodejs.org/), which are running with a [web view](https://code.visualstudio.com/api/extension-guides/webview) and can also interact with a [Visual Studio Code](https://code.visualstudio.com/api/references/vscode-api) instance.
 
 They can be run for a workspace or globally for an user.
