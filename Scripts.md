@@ -1,5 +1,3 @@
-# [Home](Home) :: Scripts
-
 Scripts can be used to any kind of custom logic for a workspace.
 
 Press `F1`, select `Power Tools: Scripts` and choose one of the following commands:
