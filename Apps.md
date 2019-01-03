@@ -102,6 +102,14 @@ exports.onEvent = async (args) => {
 };
 
 /**
+ * The web view is going to be disposed.
+ */
+exports.onDispose = (args) => {
+    // TODO
+};
+
+
+/**
  * This returns the title, which is displayed in the tab
  * of the web view.
  */
