@@ -98,6 +98,10 @@ exports.onEvent = async (args) => {
         case 'on.loaded':
             // page inside web view has been completely loaded
             break;
+
+        case 'on.close':
+            // the web view is going to be closed
+            break;
     }
 };
 
