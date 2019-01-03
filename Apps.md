@@ -99,6 +99,13 @@ exports.onEvent = async (args) => {
             // page inside web view has been completely loaded
             break;
 
+        case 'on.hidden':
+            // web view has went to the background
+            break;
+        case 'on.shown':
+            // web view has went to the foreground
+            break;
+
         case 'on.close':
             // the web view is going to be closed
             break;
