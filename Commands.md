@@ -1,5 +1,3 @@
-# [Home](Home) :: Commands
-
 To enhance your editor, you can register custom [commands](https://code.visualstudio.com/api/references/commands), which can be used from anywhere in the editor, by using the [API](https://code.visualstudio.com/api/references/vscode-api), e.g.
 
 Create a `commands` section to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entry:
