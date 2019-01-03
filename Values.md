@@ -1,5 +1,3 @@
-# [Home](/Home) :: Values
-
 Values (or *placeholders*) can be used to define dynamic settings, e.g.
 
 Create a `values` section to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entry as key/value pairs:
