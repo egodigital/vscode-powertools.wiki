@@ -1,5 +1,3 @@
-# [Home](Home) :: Startups
-
 *Startups* are similar to *Autostart* in Windows.
 
 They make it possible to define tasks, as scripts or shell commands, which are executed after a (new) workspace has been loaded (or its configuration has been changed).
