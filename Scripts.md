@@ -76,7 +76,7 @@ $dump({
 
 ### $getWorkspaces( )
 
-Returns a stored list of all known workspaces.
+Returns a sorted list of all known workspaces.
 
 ```javascript
 for (let ws of $getWorkspaces()) {
