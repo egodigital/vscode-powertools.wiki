@@ -253,3 +253,11 @@ Posts a command with (optional) data from the web view to the app (script).
 ##### ego_to_string( val )
 
 Converts a value to a string, which is NOT `null` or `undefined`.
+
+## Key bindings
+
+If you would like to define [key bindings](https://code.visualstudio.com/docs/getstarted/keybindings) for quick access, you can use the following commands:
+
+| Name | Description |
+| ---- | ----------- |
+| `ego.power-tools.openApp` | Opens the list of apps, where the user can select the one, which should be opened. |
