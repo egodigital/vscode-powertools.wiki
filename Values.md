@@ -124,7 +124,7 @@ Loads data from a file.
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
 | `file` | The path to the file from where to load the file from. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
-| `format` | The target (data) format to use. Default: `string` | yes |
+| `format` | The target (data) format to use. Default: `string` | no |
 
 ##### format
 
