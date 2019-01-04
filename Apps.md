@@ -238,9 +238,17 @@ Creates an element from [Markdown](https://github.com/showdownjs/showdown).
 
 Checks if a value is `null` or `undefined`.
 
+##### ego_log( msg )
+
+Logs a message.
+
 ##### ego_open_external_url( url, text )
 
 Asks the user in Visual Studio Code, if an external URL should be opened.
+
+##### ego_post( command, data )
+
+Sends a message from the web view to the app (script).
 
 ##### ego_to_string( val )
 
