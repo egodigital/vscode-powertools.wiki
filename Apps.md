@@ -248,7 +248,7 @@ Asks the user in Visual Studio Code, if an external URL should be opened.
 
 ##### ego_post( command, data )
 
-Sends a message from the web view to the app (script).
+Posts a command with (optional) data from the web view to the app (script).
 
 ##### ego_to_string( val )
 
