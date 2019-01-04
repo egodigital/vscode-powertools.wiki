@@ -4,9 +4,9 @@ Press `F1`, select `Power Tools: Scripts` and choose one of the following comman
 
 | Name | Description |
 | ---- | ----------- |
-| `New script ...` | Opens an editor with a new script. |
-| `Open script ...` | Opens an existing script file in an editor. |
-| `Run script ...` | Runs a script for the currently opened (JavaScript) text editor. |
+| `New Script ...` | Opens an editor with a new script. |
+| `Open Script ...` | Opens an existing script file in an editor. |
+| `Run Script ...` | Runs a script for the currently opened (JavaScript) text editor. |
 
 ## Demo
 
