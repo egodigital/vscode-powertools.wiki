@@ -254,6 +254,16 @@ Posts a command with (optional) data from the web view to the app (script).
 
 Converts a value to a string, which is NOT `null` or `undefined`.
 
+## App stores
+
+### Custom stores
+
+By default, a [default app store](https://egodigital.github.io/vscode-powertools/apps/store.json) is used.
+
+You can define an own, by pressing `F1` and choosing `Power Tools: Global Settings`.
+
+The JSON, that describes a store, uses the [AppStore interface](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appstore.html).
+
 ## Key bindings
 
 If you would like to define [key bindings](https://code.visualstudio.com/docs/getstarted/keybindings) for quick access, you can use the following commands:
