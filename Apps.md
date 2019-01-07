@@ -256,6 +256,10 @@ Converts a value to a string, which is NOT `null` or `undefined`.
 
 ## App stores
 
+The extension can manage app stores, which are catalogs of apps.
+
+To open a store, simply press `F1`, choose `Power Tools: Apps` and execute `Open Store ...` command.
+
 ### Custom stores
 
 By default, a [default app store](https://egodigital.github.io/vscode-powertools/apps/store.json) is used.
