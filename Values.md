@@ -180,7 +180,7 @@ Provides a value by running a shell command.
 {
     "ego.power-tools": {
         "values": {
-            "currentTime": {
+            "currentGitUser": {
                 "command": "git config user.email",
                 "type": "shell"
             }
