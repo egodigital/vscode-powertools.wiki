@@ -1,4 +1,4 @@
-Scripts can be used to any kind of custom logic for a workspace.
+Scripts can be used to realize any kind of custom logic for a workspace, based on [Node.js](https://nodejs.org/).
 
 Press `F1`, select `Power Tools: Scripts` and choose one of the following commands:
 
