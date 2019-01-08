@@ -214,7 +214,7 @@ Now you should be able to open the app by pressing `F1`, selecting `Power Tools:
 | `name`<sup>*</sup> | The (display) name of the app. | no |
 | `options` | Options for the script. | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
-| `script`<sup>*</sup> | The script to execute. | yes |
+| `script`<sup>*</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
 
 <sup>* supports [placeholders](Values)</sup>
 
