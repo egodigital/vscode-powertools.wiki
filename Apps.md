@@ -14,7 +14,7 @@ Then enter the name and description for your app and the extension will create a
 
 ![demo-apps1.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-apps1.gif)
 
-Open the new app by pressing `F1`, selecting `Power Tools: Apps`, choosing the command `Open app ...` and then starting it, by selecting the entry with the name of the app.
+Open the new app by pressing `F1`, selecting `Power Tools: Apps`, choosing the command `Open App ...` and then starting it, by selecting the entry with the name of the app.
 
 The following files will be created:
 
