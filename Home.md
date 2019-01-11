@@ -1,5 +1,7 @@
 # vscode-powertools wiki
 
+![Power Tools](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo.gif)
+
 * [Apps](Apps)
 * [Buttons](Buttons)
 * [Commands](Commands)
