@@ -41,6 +41,7 @@ exports.execute = async (args) => {
 | `button` | Defines an optional button, which executes the command. | no |
 | `description` | A description for the command. | no |
 | `if` | (JavaScript) Code that checks if command is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
+| `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `name` | The (display) name for the GUI. | no |
 | `options` | Options for the script. | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
