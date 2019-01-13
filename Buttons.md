@@ -43,6 +43,7 @@ exports.execute = async (args) => {
 | `action` | The action to invoke. | yes |
 | `color`<sup>*</sup> | The RGB text color. | no |
 | `if` | (JavaScript) Code that checks if button is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
+| `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `isRight` | Display button one the right side or not. Default: `(false)` | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `priority` | A (numeric) value that defines the priority, the button should be displayed with. | no |
