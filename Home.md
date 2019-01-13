@@ -1,5 +1,7 @@
 # vscode-powertools wiki
 
+A repository with code examples can be found at [vscode-powertools-samples](https://github.com/egodigital/vscode-powertools-samples).
+
 * [Apps](Apps)
 * [Buttons](Buttons)
 * [Commands](Commands)
