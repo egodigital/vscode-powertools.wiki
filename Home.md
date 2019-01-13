@@ -5,6 +5,7 @@
 * [Commands](Commands)
 * [Conditional Settings](Conditional%20Settings)
 * [Events](Events)
+* [Import Settings](Import%20Settings)
 * [Jobs](Jobs)
 * [Scripts](Scripts)
 * [Startups](Startups)
