@@ -49,6 +49,7 @@ exports.execute = async (args) => {
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
 | `if` | (JavaScript) Code that checks if event is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
+| `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `platforms` | A list of one or more platform IDs, where the event should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `type` | The type. Current supports: `file.changed`, `file.created`, `file.deleted` and `file.saved`. Default: all | no |
 
