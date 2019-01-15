@@ -14,5 +14,5 @@ If you would like to define [key bindings](https://code.visualstudio.com/docs/ge
 
 | Name | Description |
 | ---- | ----------- |
-| `ego.power-tools.codeExecution` | Opens the import box for executing JavaScript code. |
+| `ego.power-tools.codeExecution` | Opens the input box for executing JavaScript code. |
 
