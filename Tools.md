@@ -4,6 +4,8 @@ A set of useful and handy helpers.
 
 Executes a line of (JavaScript) code.
 
+![demo-tools1.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-tools1.gif)
+
 Enter `$help` to open the list of available functions and module.
 
 ### Key bindings
