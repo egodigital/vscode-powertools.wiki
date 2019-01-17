@@ -154,6 +154,15 @@ Alias for `$guid`.
 $uuid
 ```
 
+### Modules
+
+Name | Description | Example
+---- | ----------- | -------
+`_` | [lodash](https://lodash.com/) | `_.isString(5979)`
+`$fs` | [fs-extra](https://github.com/jprichardson/node-fs-extra) | `$fs.existsSync("/path/to/something")`
+`$h` | [helpers](https://github.com/egodigital/vscode-powertools/blob/master/src/helpers.ts) | `$h.normalizeString("TM+MK")`
+`$vs` | [Visual Studio Code API](https://code.visualstudio.com/api/references/vscode-api) | `$vs.commands.getCommands`
+
 ### Key bindings
 
 If you would like to define [key bindings](https://code.visualstudio.com/docs/getstarted/keybindings) for quick access, you can use the following commands:
