@@ -8,6 +8,152 @@ Executes a line of (JavaScript) code.
 
 Enter `$help` to open the list of available functions and modules.
 
+### Functions
+
+#### $asc(str)
+
+Handles a value as string and returns the ASCII (codes).
+
+```javascript
+$asc("T")
+```
+
+#### $cmd(id, ...args)
+
+Executes a [Visual Studio Code command](https://code.visualstudio.com/api/references/commands).
+
+```javascript
+$cmd("editor.action.selectAll")
+```
+
+#### $emojis(search?)
+
+Returns a list of [emojis](https://www.npmjs.com/package/node-emoji), by using an optional filter.
+
+```javascript
+$emojis("heart")
+```
+
+#### $guid(version?)
+
+Generates a GUID.
+
+```javascript
+$guid
+```
+
+#### $hash(algo, val, asBlob?)
+
+Hashes a value.
+
+```javascript
+$hash("sha1", "TM+MK")
+```
+
+#### $htmldec(val)
+
+Handles a values as string, and decodes the HTML entities.
+
+```javascript
+$htmldec("5979 &gt; 23979")
+```
+
+#### $htmlenc(val)
+
+Handles a values as string, and encodes the HTML entities.
+
+```javascript
+$htmlenc("<tm>")
+```
+
+#### $md5(val, asBlob?)
+
+Hashes a value with MD5.
+
+```javascript
+$md5("TM+MK")
+```
+
+#### $pwd(length?, allowedChars?)
+
+Generates a password.
+
+```javascript
+$pwd(64)
+```
+
+#### $r(id)
+
+Extended [require() function](https://nodejs.org/api/modules.html#modules_require), which also allows to access the [modules of that extension](https://github.com/egodigital/vscode-powertools/blob/master/package.json).
+
+```javascript
+$r("moment").utc()
+```
+
+#### $res(val, mapper?)
+
+Resolves a value.
+
+```javascript
+$res( Promise.resolve("TM"), s => s.toLowerCase() )
+```
+
+#### $sha1(val, asBlob?)
+
+Hashes a value with SHA-1.
+
+```javascript
+$sha1("TM+MK")
+```
+
+#### $sha256(val, asBlob?)
+
+Hashes a value with SHA-256.
+
+```javascript
+$sha256("TM+MK")
+```
+
+#### $sha256(val, asBlob?)
+
+Hashes a value with SHA-256.
+
+```javascript
+$sha256("TM+MK")
+```
+
+#### $sha384(val, asBlob?)
+
+Hashes a value with SHA-384.
+
+```javascript
+$sha384("TM+MK")
+```
+
+#### $sha512(val, asBlob?)
+
+Hashes a value with SHA-512.
+
+```javascript
+$sha512("TM+MK")
+```
+
+#### $unwrap(val, maxLevel?`, level?)
+
+Unwraps a value from being a function.
+
+```javascript
+$unwrap(() => 5979)
+```
+
+#### $uuid(version?)
+
+Alias for `$guid`.
+
+```javascript
+$uuid
+```
+
 ### Key bindings
 
 If you would like to define [key bindings](https://code.visualstudio.com/docs/getstarted/keybindings) for quick access, you can use the following commands:
