@@ -79,8 +79,8 @@ A file has been changed.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `exclude`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
-| `files`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+| `exclude`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
 
 <sup>* supports [placeholders](Values)</sup>
 
@@ -108,8 +108,8 @@ A file has been created.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `exclude`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
-| `files`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+| `exclude`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
 
 <sup>* supports [placeholders](Values)</sup>
 
@@ -137,8 +137,8 @@ A file has been deleted.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `exclude`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
-| `files`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+| `exclude`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
 
 <sup>* supports [placeholders](Values)</sup>
 
@@ -166,8 +166,8 @@ A file has been saved from the editor by user.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `exclude`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
-| `files`<sup>*</sup> | One or more [glob patters](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+| `exclude`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
 
 <sup>* supports [placeholders](Values)</sup>
 
