@@ -284,7 +284,7 @@ The JSON, that describes a store, uses the [AppStore interface](https://egodigit
 
 ## Key bindings
 
-If you would like to define [key bindings](https://code.visualstudio.com/docs/getstarted/keybindings) for quick access, you can use the following commands:
+If you would like to define [key bindings](https://code.visualstudio.com/docs/getstarted/keybindings) for quick access, you are able to setup a shortcut for the following commands:
 
 | Name | Description |
 | ---- | ----------- |
