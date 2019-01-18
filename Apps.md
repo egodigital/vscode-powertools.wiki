@@ -2,7 +2,7 @@ Apps are [Node.js based scripts](https://nodejs.org/), which are running with a 
 
 They can be run for a workspace or globally for an user.
 
-They do run with [MD Bootstrap Free](https://mdbootstrap.com/docs/jquery/) and [jQuery 3](https://jquery.com/) inside a web view.
+[MD Bootstrap Free](https://mdbootstrap.com/docs/jquery/) and [jQuery 3](https://jquery.com/) is used for realizing an UI.
 
 ## Global apps
 
