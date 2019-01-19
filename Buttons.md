@@ -112,5 +112,6 @@ Runs a shell command.
 | `command`<sup>*</sup> | The command that should be run. | no |
 | `cwd`<sup>*</sup> | The working directory. Relative paths will be mapped to the workspace root folder. Default: (workspace root folder) | no |
 | `silent` | Do not write result to output. Default: `(true)` | no |
+| `wait` | Wait until command has been executed or not. Default: `(true)` | no |
 
 <sup>* supports [placeholders](Values)</sup>
