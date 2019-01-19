@@ -51,6 +51,7 @@ exports.execute = async (args) => {
 
 | Name | Description |
 | ---- | ----------- |
+| `activeFile` | The full path to the file of the active editor. If no editor is open, an empty string is returned. |
 | `appDir` | The (possible) path of folder with the apps, inside the `.vscode-powertools` subfolder of the current user's home directory. |
 | `cwd` | The working directory of the current editor's process. |
 | `EOL` | System's End-Of-Line char sequence. |
