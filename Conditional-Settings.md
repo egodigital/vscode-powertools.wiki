@@ -16,4 +16,4 @@ The following example, runs an `npm install` on [startup](Startups), only if `no
 }
 ```
 
-The complete list of functions, modules and constants, can be found at the [Executable Settings](Executable Settings) page.
+The complete list of functions, modules and constants, can be found at the [Executable Settings](Executable%20Settings) page.
