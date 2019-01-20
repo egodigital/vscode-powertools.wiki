@@ -51,6 +51,8 @@ To start or stop jobs, press `F1`, select `Power Tools: Jobs` and choose the one
 | `if` | (JavaScript) Code that checks if job is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `name`<sup>*</sup> | The (display) name of the job. | no |
+| `onCreated` | The (JavaScript) code to executed after job has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
+| `onDestroyed` | The (JavaScript) code to executed after job has been destroyed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `platforms` | A list of one or more platform IDs, where the job should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `time`<sup>*</sup> | The (crontab) time. Default: `0 * * * * *` | no |
 
