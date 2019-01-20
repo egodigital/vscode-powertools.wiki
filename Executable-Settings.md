@@ -18,9 +18,37 @@ The following example, runs an `npm install` on [startup](https://github.com/ego
 
 Keep in mind: Any code needs to be executed synchronously and does NOT support async patterns, like [Promises](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Promise)!
 
+## onCreated and onDestroyed
+
+For settings like [apps](https://github.com/egodigital/vscode-powertools/wiki/Apps), [buttons](https://github.com/egodigital/vscode-powertools/wiki/Buttons), [commands](https://github.com/egodigital/vscode-powertools/wiki/Commands), [events](https://github.com/egodigital/vscode-powertools/wiki/Events) and [jobs](https://github.com/egodigital/vscode-powertools/wiki/Jobs), you can define the `onCreated` and/or `onDestroyed` settings, which execute code, after an item has been created or destroyed:
+
+```json
+{
+    "ego.power-tools": {
+        "buttons": [
+            {
+                "text": "Button 1",
+                "action": {
+                    "type": "script",
+                    "script": "mybutton.js"
+                },
+
+                "if": " !$s['mybutton'] ",
+                "onCreated": " $s['mybutton'] = true ",
+                "onDestroyed": " delete $s['mybutton'] "
+            }
+        ]
+    }
+}
+```
+
 ## Documentation
 
 ### Constants
+
+#### $s
+
+The current [session stroage](https://github.com/mkloubert/vscode-helpers#session-), which is available while the extension is running.
 
 #### $v
 
