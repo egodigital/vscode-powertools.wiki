@@ -36,6 +36,18 @@ For settings like [apps](https://github.com/egodigital/vscode-powertools/wiki/Ap
                 "if": " !$s['mybutton'] ",
                 "onCreated": " $s['mybutton'] = true ",
                 "onDestroyed": " delete $s['mybutton'] "
+            },
+
+            {
+                "text": "Button 2 (will not be created)",
+                "action": {
+                    "type": "script",
+                    "script": "mybutton.js"
+                },
+
+                "if": " !$s['mybutton'] ",
+                "onCreated": " $s['mybutton'] = true ",
+                "onDestroyed": " delete $s['mybutton'] "
             }
         ]
     }
