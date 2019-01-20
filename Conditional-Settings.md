@@ -16,4 +16,4 @@ The following example, runs an `npm install` on [startup](https://github.com/ego
 }
 ```
 
-The complete list of functions, modules and constants, can be found at the [Executable Settings](Executable%20Settings#documentation) page.
+The complete list of functions, modules and constants, can be found at the [Executable Settings](Executable%20Settings) page.
