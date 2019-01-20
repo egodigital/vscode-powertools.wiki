@@ -26,12 +26,36 @@ Executes a [Visual Studio Code command](https://code.visualstudio.com/api/refere
 $cmd("editor.action.selectAll")
 ```
 
+#### $DELETE(url, body?, headers?)
+
+Starts a HTTP DELETE request.
+
+```javascript
+$DELETE("https://example.com/users/19861222")
+```
+
 #### $emojis(search?)
 
 Returns a list of [emojis](https://www.npmjs.com/package/node-emoji), by using an optional filter.
 
 ```javascript
 $emojis("heart")
+```
+
+#### $exec()
+
+Executes the code in the currently running editor.
+
+```javascript
+$exec
+```
+
+#### $GET(url, headers?)
+
+Starts a HTTP GET request.
+
+```javascript
+$GET("https://example.com/users/19790905")
 ```
 
 #### $guid(version?)
@@ -66,12 +90,60 @@ Handles a values as string, and encodes the HTML entities.
 $htmlenc("<tm>")
 ```
 
+#### $ip(version6?, timeout?)
+
+Tries to detect the public IP address.
+
+```javascript
+$ip(true)
+```
+
+#### $ip4(timeout?)
+
+Tries to detect the public IP address (version 4).
+
+```javascript
+$ip4
+```
+
+#### $ip6(timeout?)
+
+Tries to detect the public IP address (version 6).
+
+```javascript
+$ip6
+```
+
 #### $md5(val, asBlob?)
 
 Hashes a value with MD5.
 
 ```javascript
 $md5("TM+MK")
+```
+
+#### $PATCH(url, body?, headers?)
+
+Starts a HTTP PATCH request.
+
+```javascript
+$PATCH("https://example.com/users/19790905")
+```
+
+#### $POST(url, body?, headers?)
+
+Starts a HTTP POST request.
+
+```javascript
+$POST("https://example.com/users/19790905")
+```
+
+#### $PUT(url, body?, headers?)
+
+Starts a HTTP PUT request.
+
+```javascript
+$PUT("https://example.com/users/19790905")
 ```
 
 #### $pwd(length?, allowedChars?)
