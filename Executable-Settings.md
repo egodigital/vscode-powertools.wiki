@@ -18,9 +18,11 @@ The following example, runs an `npm install` on [startup](https://github.com/ego
 
 Keep in mind: Any code needs to be executed synchronously and does NOT support async patterns, like [Promises](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Promise)!
 
-## Constants
+## Documentation
 
-### $v
+### Constants
+
+#### $v
 
 All available [values](Values) as key/value pair.
 
@@ -28,9 +30,9 @@ All available [values](Values) as key/value pair.
 !$fs.existsSync( $v['workspaceRoot'] + '/node_modules' )
 ```
 
-## Functions
+### Functions
 
-### $r( moduleId )
+#### $r( moduleId )
 
 Can (also) access any [module of that extension](https://github.com/egodigital/vscode-powertools/blob/master/package.json).
 
@@ -38,7 +40,7 @@ Can (also) access any [module of that extension](https://github.com/egodigital/v
 $r('moment')().format('YYYY-MM-DD') === '1979-09-05'
 ```
 
-## Modules
+### Modules
 
 | Name | Description |
 | ---- | ---- |
@@ -48,4 +50,3 @@ $r('moment')().format('YYYY-MM-DD') === '1979-09-05'
 | `$m` | [Moment.js](https://momentjs.com) with [timezone support](https://momentjs.com/timezone/) |
 | `$p` | [Node.js path module](https://nodejs.org/api/path.html) |
 | `$vs` | [Visual Studio Code API](https://code.visualstudio.com/api/references/vscode-api) |
-
