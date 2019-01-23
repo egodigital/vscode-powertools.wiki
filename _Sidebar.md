@@ -5,6 +5,7 @@
   * [Conditional Settings](Conditional%20Settings)
   * [Events](Events)
   * [Executable Settings](Executable%20Settings)
+  * [Global Settings](Global%20Settings)
   * [Import Settings](Import%20Settings)
   * [Jobs](Jobs)
   * [Scripts](Scripts)
