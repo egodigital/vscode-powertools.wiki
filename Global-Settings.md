@@ -9,7 +9,7 @@ Press `CTRL + ,` and edit the `settings.json`, by using the `ego.power-tools.use
 
 ```json
 {
-    "ego.power-tools": {
+    "ego.power-tools.user": {
         "buttons": [
             {
                 "text": "Click me!",
