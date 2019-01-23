@@ -8,6 +8,7 @@ A repository with code examples can be found at [vscode-powertools-samples](http
 * [Conditional Settings](Conditional%20Settings)
 * [Events](Events)
 * [Executable Settings](Executable%20Settings)
+* [Global Settings](Global%20Settings)
 * [Import Settings](Import%20Settings)
 * [Jobs](Jobs)
 * [Scripts](Scripts)
