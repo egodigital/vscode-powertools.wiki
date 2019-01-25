@@ -1,6 +1,6 @@
 Settings, like [if](Conditional%20Settings), execute JavaScript code, the time, when they are handled.
 
-The following example, runs an `npm install` on [startup](https://github.com/egodigital/vscode-powertools/wiki/Startups), only if `node_modules` folder does not exist.
+The following example, runs a `npm install` on [startup](https://github.com/egodigital/vscode-powertools/wiki/Startups), only if `node_modules` folder does not exist.
 
 ```json
 {
