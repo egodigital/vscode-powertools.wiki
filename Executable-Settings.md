@@ -60,7 +60,7 @@ For settings like [apps](https://github.com/egodigital/vscode-powertools/wiki/Ap
 
 #### $s
 
-The current [session stroage](https://github.com/mkloubert/vscode-helpers#session-), which is available while the extension is running.
+The current [session storage](https://github.com/mkloubert/vscode-helpers#session-), which is available while the extension is running.
 
 #### $v
 
