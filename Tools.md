@@ -122,6 +122,14 @@ Hashes a value with MD5.
 $md5("TM+MK")
 ```
 
+#### $now(timezone?)
+
+Returns the current [time](https://momentjs.com/) with an optional [timezone](https://momentjs.com/timezone/).
+
+```javascript
+$now("Europe/Berlin")
+```
+
 #### $PATCH(url, body?, headers?)
 
 Starts a HTTP PATCH request.
@@ -186,14 +194,6 @@ Hashes a value with SHA-256.
 $sha256("TM+MK")
 ```
 
-#### $sha256(val, asBlob?)
-
-Hashes a value with SHA-256.
-
-```javascript
-$sha256("TM+MK")
-```
-
 #### $sha384(val, asBlob?)
 
 Hashes a value with SHA-384.
@@ -218,6 +218,14 @@ Unwraps a value from being a function.
 $unwrap(() => 5979)
 ```
 
+#### $utc()
+
+Returns the current [time](https://momentjs.com/) in [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time).
+
+```javascript
+$utc
+```
+
 #### $uuid(version?)
 
 Alias for `$guid`.
@@ -233,6 +241,7 @@ Name | Description | Example
 `_` | [lodash](https://lodash.com/) | `_.isString(5979)`
 `$fs` | [fs-extra](https://github.com/jprichardson/node-fs-extra) | `$fs.existsSync("/path/to/something")`
 `$h` | [helpers](https://github.com/egodigital/vscode-powertools/blob/master/src/helpers.ts) | `$h.normalizeString("TM+MK")`
+`$m` | [Moment.js](https://momentjs.com/ | `$m()`
 `$vs` | [Visual Studio Code API](https://code.visualstudio.com/api/references/vscode-api) | `$vs.commands.getCommands`
 
 ### Key bindings
