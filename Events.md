@@ -57,6 +57,26 @@ exports.execute = async (args) => {
 
 #### type
 
+##### document.opened
+
+A document has been opened in the editor.
+
+```javascript
+{
+    "ego.power-tools": {
+        "events": [
+            {
+                "type": "document.opened",
+                "action": {
+                    "script": "my_event.js",
+                    "type": "script"
+                }
+            }
+        ]
+    }
+}
+```
+
 ##### file.changed
 
 A file has been changed.
