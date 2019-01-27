@@ -53,6 +53,14 @@ for (let workspaceName in $workspaces) {
 
 ## Functions
 
+### $alert( msg )
+
+Shows a (warning) popup.
+
+```javascript
+await $alert('Hello, TM!');
+```
+
 ### $clear( )
 
 Clears the console.
