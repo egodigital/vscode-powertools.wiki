@@ -10,6 +10,14 @@ Enter `$help` to open the list of available functions and modules.
 
 ### Functions
 
+#### $alert(msg)
+
+Shows a (wanring) popup.
+
+```javascript
+$alert("Hello, TM!")
+```
+
 #### $asc(str)
 
 Handles a value as string and returns the ASCII (codes).
@@ -48,6 +56,14 @@ Executes the code in the currently running editor.
 
 ```javascript
 $exec
+```
+
+#### $full(path)
+
+Returns a full path.
+
+```javascript
+$full("dir1/subDir1_1/myFile.txt")
 ```
 
 #### $GET(url, headers?)
@@ -114,6 +130,14 @@ Tries to detect the public IP address (version 6).
 $ip6
 ```
 
+#### $md(markdown)
+
+Handles a value as [Markdown](https://github.com/showdownjs/showdown) string.
+
+```javascript
+$md("# Header 1\\n\\nHello, TM!")
+```
+
 #### $md5(val, asBlob?)
 
 Hashes a value with MD5.
@@ -168,6 +192,14 @@ Extended [require() function](https://nodejs.org/api/modules.html#modules_requir
 
 ```javascript
 $r("moment").utc()
+```
+
+#### $read(file, enc?)
+
+Reads data from a file. Relative paths will be mapped to the directory of the currently opened editor or the `.vscode-powertools` sub folder inside the user's home directory.
+
+```javascript
+$read("myFile.txt")
 ```
 
 #### $res(val, mapper?)
@@ -234,6 +266,14 @@ Alias for `$guid`.
 $uuid
 ```
 
+#### $write(file, data, enc?)
+
+Writes data to a file. Relative paths will be mapped to the directory of the currently opened editor or the `.vscode-powertools` sub folder inside the user's home directory.
+
+```javascript
+$write("myFile.txt", "Data to write. Can be a string, stream or buffer")
+```
+
 ### Modules
 
 Name | Description | Example
@@ -241,7 +281,8 @@ Name | Description | Example
 `_` | [lodash](https://lodash.com/) | `_.isString(5979)`
 `$fs` | [fs-extra](https://github.com/jprichardson/node-fs-extra) | `$fs.existsSync("/path/to/something")`
 `$h` | [helpers](https://github.com/egodigital/vscode-powertools/blob/master/src/helpers.ts) | `$h.normalizeString("TM+MK")`
-`$m` | [Moment.js](https://momentjs.com/ | `$m()`
+`$m` | [Moment.js](https://momentjs.com/) | `$m()`
+`$o` | [opn](https://www.npmjs.com/package/opn) | `$o("https://e-go-digital.com")`
 `$vs` | [Visual Studio Code API](https://code.visualstudio.com/api/references/vscode-api) | `$vs.commands.getCommands`
 
 ### Key bindings
