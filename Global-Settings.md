@@ -1,3 +1,5 @@
+## settings.json
+
 The following features can be defined globally without having a relationship to a workspace:
 
 * [buttons](Buttons)
@@ -25,3 +27,7 @@ Press `CTRL + ,` and edit the `settings.json`, by using the `ego.power-tools.use
 ```
 
 Relative paths, for script files e.g., will be mapped to the `.vscode-powertools` sub folder inside the current user's home directory.
+
+## Extension settings
+
+Press `F1` and select `Power Tools: Global Settings` to open the web view with the extension settings.
