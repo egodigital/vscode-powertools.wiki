@@ -12,6 +12,12 @@ Press `F1`, select `Power Tools: Scripts` and choose one of the following comman
 
 ![demo-scripts.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-scripts.gif)
 
+## Other languages
+
+Instead of executing JavaScript code, you are also able to compile from:
+
+* [CoffeeScript](https://coffeescript.org)
+
 ## Constants
 
 ### $cancel
