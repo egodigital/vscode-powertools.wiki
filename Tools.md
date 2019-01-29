@@ -242,7 +242,7 @@ Hashes a value with SHA-512.
 $sha512("TM+MK")
 ```
 
-#### $unwrap(val, maxLevel?`, level?)
+#### $unwrap(val, maxLevel?, level?)
 
 Unwraps a value from being a function.
 
