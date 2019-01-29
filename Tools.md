@@ -12,7 +12,7 @@ Enter `$help` to open the list of available functions and modules.
 
 #### $alert(msg)
 
-Shows a (wanring) popup.
+Shows a (warning) popup.
 
 ```javascript
 $alert("Hello, TM!")
