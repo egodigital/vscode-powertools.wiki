@@ -26,12 +26,39 @@ Handles a value as string and returns the ASCII (codes).
 $asc("T")
 ```
 
+#### $beautify()
+
+Beautifies the code in the active editor and opens the result in a new one.
+
+The following languages are supported:
+
+* CSS
+* HTML
+* JavaScript
+
+```javascript
+$beautify
+```
+
 #### $cmd(id, ...args)
 
 Executes a [Visual Studio Code command](https://code.visualstudio.com/api/references/commands).
 
 ```javascript
 $cmd("editor.action.selectAll")
+```
+
+#### $compile()
+
+Compiles the code in the active editor and opens the result in a new one.
+
+The following languages are supported:
+
+* CoffeeScript
+* LESS
+
+```javascript
+$compile
 ```
 
 #### $DELETE(url, body?, headers?)
@@ -240,6 +267,21 @@ Hashes a value with SHA-512.
 
 ```javascript
 $sha512("TM+MK")
+```
+
+#### $uglify()
+
+Uglifies the code in the active editor and opens the result in a new one.
+
+The following languages are supported:
+
+* CoffeeScript
+* CSS
+* JavaScript
+* LESS
+
+```javascript
+$uglify
 ```
 
 #### $unwrap(val, maxLevel?, level?)
