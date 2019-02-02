@@ -8,6 +8,32 @@ Executes a line of (JavaScript) code.
 
 Enter `$help` to open the list of available functions and modules.
 
+### Constants
+
+#### $cancel
+
+The [CancellationToken](https://code.visualstudio.com/api/references/vscode-api#CancellationToken) object, to check the current progress state.
+
+```javascript
+$cancel.isCancellationRequested
+```
+
+#### $e
+
+Stores the content of the active text editor, if available.
+
+```javascript
+$alert( $e )
+```
+
+#### $progress
+
+The [Progress](https://code.visualstudio.com/api/references/vscode-api#Progress) object, to control the current progress state ... s. [withProgress()](https://code.visualstudio.com/api/references/vscode-api).
+
+```javascript
+$progress.report({ message: 'Hello, TM!' })
+```
+
 ### Functions
 
 #### $alert(msg)
@@ -40,6 +66,14 @@ The following languages are supported:
 $beautify
 ```
 
+#### $buff(val, enc?)
+
+Converts a value to a [Buffer](https://nodejs.org/api/buffer.html), if needed.
+
+```javascript
+$buff('Hello, TM!', 'utf8')
+```
+
 #### $cmd(id, ...args)
 
 Executes a [Visual Studio Code command](https://code.visualstudio.com/api/references/commands).
@@ -59,6 +93,14 @@ The following languages are supported:
 
 ```javascript
 $compile
+```
+
+#### $csv(data)
+
+Handles data as string in CSV format and displays them.
+
+```javascript
+$csv( $GET('https://example.com/file.csv') )
 ```
 
 #### $DELETE(url, body?, headers?)
@@ -157,6 +199,22 @@ Tries to detect the public IP address (version 6).
 $ip6
 ```
 
+#### $ltrim(val)
+
+Handles data as string and trims from leading whitespaces.
+
+```javascript
+$ltrim('  TM + MK   ')
+```
+
+#### $lower(val)
+
+Handles data as string and converts to lower case characters.
+
+```javascript
+$lower('  tm + MK   ')
+```
+
 #### $md(markdown)
 
 Handles a value as [Markdown](https://github.com/showdownjs/showdown) string.
@@ -237,6 +295,14 @@ Resolves a value.
 $res( Promise.resolve("TM"), s => s.toLowerCase() )
 ```
 
+#### $rtrim(val)
+
+Handles data as string and trims from ending whitespaces.
+
+```javascript
+$ltrim('  TM + MK   ')
+```
+
 #### $sha1(val, asBlob?)
 
 Hashes a value with SHA-1.
@@ -269,6 +335,14 @@ Hashes a value with SHA-512.
 $sha512("TM+MK")
 ```
 
+#### $trim(val)
+
+Handles data as string and trims from leading and ending whitespaces.
+
+```javascript
+$trim('  TM + MK   ')
+```
+
 #### $uglify()
 
 Uglifies the code in the active editor and opens the result in a new one.
@@ -290,6 +364,14 @@ Unwraps a value from being a function.
 
 ```javascript
 $unwrap(() => 5979)
+```
+
+#### $upper(val)
+
+Handles data as string and converts to upper case characters.
+
+```javascript
+$upper('  tm + MK   ')
 ```
 
 #### $utc()
