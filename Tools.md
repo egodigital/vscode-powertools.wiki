@@ -212,7 +212,7 @@ $ltrim('  TM + MK   ')
 Handles data as string and converts to lower case characters.
 
 ```javascript
-$lower('  tm + MK   ')
+$lower('tm + MK')
 ```
 
 #### $md(markdown)
@@ -371,7 +371,7 @@ $unwrap(() => 5979)
 Handles data as string and converts to upper case characters.
 
 ```javascript
-$upper('  tm + MK   ')
+$upper('tm + MK')
 ```
 
 #### $utc()
