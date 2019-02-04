@@ -61,6 +61,7 @@ The following languages are supported:
 * CSS
 * HTML
 * JavaScript
+* JSON
 
 ```javascript
 $beautify
@@ -360,6 +361,7 @@ The following languages are supported:
 * CoffeeScript
 * CSS
 * JavaScript
+* JSON
 * LESS
 
 ```javascript
