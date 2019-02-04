@@ -335,6 +335,14 @@ Hashes a value with SHA-512.
 $sha512("TM+MK")
 ```
 
+#### $str(val, enc?)
+
+Returns a value or object as string that is NOT `(null)` and NOT `(undefined)`.
+
+```javascript
+$str(5979 + 23979)
+```
+
 #### $trim(val)
 
 Handles data as string and trims from leading and ending whitespaces.
