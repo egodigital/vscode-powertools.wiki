@@ -67,7 +67,7 @@ exports.execute = async (args) => {
 
 ### File explorer and context menus
 
-If you want to make one or more commands available in and active editor, the file explorer or a context menu of an editor, set `forFile` and/or `forFolder` to `(true)`.
+If you want to make one or more commands available in an active editor, the file explorer or a context menu of an editor, set `forFile` and/or `forFolder` to `(true)`.
 
 Choose `Execute Power Command` (or `Power Tools: Execute Power Command` from command palette) to execute a command.
 
