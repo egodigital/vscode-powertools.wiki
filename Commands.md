@@ -40,6 +40,7 @@ exports.execute = async (args) => {
 | ---- | ----------- | :-------: |
 | `button` | Defines an optional button, which executes the command. | no |
 | `description` | A description for the command. | no |
+| `forFile` | A description for the command. | no |
 | `if` | (JavaScript) Code that checks if command is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `name` | The (display) name for the GUI. | no |
@@ -62,3 +63,9 @@ exports.execute = async (args) => {
 | `tooltip`<sup>*</sup> | The tooltip text. | no |
 
 <sup>* supports [placeholders](Values)</sup>
+
+### File explorer and context menus
+
+If you want to make one or more commands available in and active editor, the file explorer or a context menu of an editor, set `forFile` and/or `forFolder` to `(true)`.
+
+Choose `Execute Power Command` (or `Power Tools: Execute Power Command` from command palette) to execute a command.
