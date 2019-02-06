@@ -40,7 +40,8 @@ exports.execute = async (args) => {
 | ---- | ----------- | :-------: |
 | `button` | Defines an optional button, which executes the command. | no |
 | `description` | A description for the command. | no |
-| `forFile` | A description for the command. | no |
+| `forFile` | Indicates if that command can be executed for a current or selected file or not (s. [File explorer and context menus](#file-explorer-and-context-menus)). Default: `(false)` | no |
+| `forFolder` | Indicates if that command can be executed for a current or selected folder or not (s. [File explorer and context menus](#file-explorer-and-context-menus)). Default: `(false)` | no |
 | `if` | (JavaScript) Code that checks if command is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `name` | The (display) name for the GUI. | no |
