@@ -70,3 +70,5 @@ exports.execute = async (args) => {
 If you want to make one or more commands available in and active editor, the file explorer or a context menu of an editor, set `forFile` and/or `forFolder` to `(true)`.
 
 Choose `Execute Power Command` (or `Power Tools: Execute Power Command` from command palette) to execute a command.
+
+![File explorer and context menus](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-commands2.gif)
