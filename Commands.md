@@ -115,5 +115,3 @@ exports.execute = async (args) => {
     }
 };
 ```
-
-If a command is executed for a folder, the `args` argument of a script implements the [GlobalCommandScriptArgumentsForFolders](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.globalcommandscriptargumentsforfolders.html) / [WorkspaceCommandScriptArgumentsForFolders](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfolders.html) interfaces, otherwise [GlobalCommandScriptArgumentsForFiles](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.globalcommandscriptargumentsforfiles.html) / [WorkspaceCommandScriptArgumentsForFiles](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfiles.html).
