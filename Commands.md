@@ -39,12 +39,12 @@ exports.execute = async (args) => {
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
 | `button` | Defines an optional button, which executes the command. | no |
-| `description` | A description for the command. | no |
+| `description`<sup>*</sup> | A description for the command. | no |
 | `forFile` | Indicates if that command can be executed for a current or selected file or not (s. [File explorer and context menus](#file-explorer-and-context-menus)). Default: `(false)` | no |
 | `forFolder` | Indicates if that command can be executed for a current or selected folder or not (s. [File explorer and context menus](#file-explorer-and-context-menus)). Default: `(false)` | no |
 | `if` | (JavaScript) Code that checks if command is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
-| `name` | The (display) name for the GUI. | no |
+| `name`<sup>*</sup> | The (display) name for the GUI. | no |
 | `onCreated` | The (JavaScript) code to executed after command has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `onDestroyed` | The (JavaScript) code to executed after command has been destroyed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `options` | Options for the script. | no |
