@@ -72,3 +72,5 @@ If you want to make one or more commands available in an active editor, the file
 Choose `Execute Power Command` (or `Power Tools: Execute Power Command` from command palette) to execute a command.
 
 ![File explorer and context menus](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-commands2.gif)
+
+If a command is executed for a folder, the `args` argument of a script implements the [GlobalCommandScriptArgumentsForFolders](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.globalcommandscriptargumentsforfolders.html) / [WorkspaceCommandScriptArgumentsForFolders](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfolders.html) interfaces, otherwise [GlobalCommandScriptArgumentsForFiles](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.globalcommandscriptargumentsforfiles.html) / [WorkspaceCommandScriptArgumentsForFiles](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfiles.html).
