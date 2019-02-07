@@ -73,4 +73,47 @@ Choose `Execute Power Command` (or `Power Tools: Execute Power Command` from com
 
 ![File explorer and context menus](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-commands2.gif)
 
+For example, add the following entry to your `settings.json` inside your workspace's sub folder `.vscode`:
+
+```json
+{
+    "ego.power-tools": {
+        "commands": {
+            "myCommand": {
+                "script": "my_command.js",
+
+                "forFile": true,
+                "forFolder": true
+            }
+        }
+    }
+}
+```
+
+Then create a `my_command.js` file in the same directory and use the following skeleton:
+
+```javascript
+exports.execute = async (args) => {
+    // args => (if file) https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfiles.html
+    //         (if folder) https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfolders.html
+
+    // https://code.visualstudio.com/api/references/vscode-api
+    const vscode = args.require('vscode');
+
+    if (args.file) {
+        // file => vscode.Uri
+
+        vscode.window.showInformationMessage(
+            `File: '${ args.file }'`
+        );
+    } else if (args.folder) {
+        // folder => vscode.Uri
+
+        vscode.window.showInformationMessage(
+            `Folder: '${ args.folder }'`
+        );   
+    }
+};
+```
+
 If a command is executed for a folder, the `args` argument of a script implements the [GlobalCommandScriptArgumentsForFolders](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.globalcommandscriptargumentsforfolders.html) / [WorkspaceCommandScriptArgumentsForFolders](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfolders.html) interfaces, otherwise [GlobalCommandScriptArgumentsForFiles](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.globalcommandscriptargumentsforfiles.html) / [WorkspaceCommandScriptArgumentsForFiles](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.workspacecommandscriptargumentsforfiles.html).
