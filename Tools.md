@@ -52,6 +52,14 @@ Handles a value as string and returns the ASCII (codes).
 $asc("T")
 ```
 
+#### $base64(val, enc?)
+
+Converts a value to a Base64 string.
+
+```javascript
+$base64("mkloubert:P@sswort123!")
+```
+
 #### $beautify()
 
 Beautifies the code in the active editor and opens the result in a new one.
@@ -62,6 +70,7 @@ The following languages are supported:
 * HTML
 * JavaScript
 * JSON
+* XML
 
 ```javascript
 $beautify
@@ -91,6 +100,7 @@ The following languages are supported:
 
 * CoffeeScript
 * LESS
+* Pug
 
 ```javascript
 $compile
@@ -360,9 +370,11 @@ The following languages are supported:
 
 * CoffeeScript
 * CSS
+* HTML
 * JavaScript
 * JSON
 * LESS
+* XML
 
 ```javascript
 $uglify
