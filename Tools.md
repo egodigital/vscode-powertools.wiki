@@ -57,7 +57,7 @@ $asc("T")
 Converts a value to a Base64 string.
 
 ```javascript
-$base64("mkloubert:P@sswort123!")
+$base64("mkloubert:P@ssword123!")
 ```
 
 #### $beautify()
