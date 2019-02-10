@@ -311,7 +311,7 @@ $res( Promise.resolve("TM"), s => s.toLowerCase() )
 Handles data as string and trims from ending whitespaces.
 
 ```javascript
-$ltrim('  TM + MK   ')
+$rtrim('  TM + MK   ')
 ```
 
 #### $sha1(val, asBlob?)
