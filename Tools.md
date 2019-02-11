@@ -433,9 +433,22 @@ Name | Description | Example
 
 ### Key bindings
 
-If you would like to define [key bindings](https://code.visualstudio.com/docs/getstarted/keybindings) for quick access, you can use the following commands:
+If you would like to define [key bindings](https://code.visualstudio.com/docs/getstarted/keybindings) for quick access, you can use the following command:
 
 | Name | Description |
 | ---- | ----------- |
 | `ego.power-tools.codeExecution` | Opens the input box for executing JavaScript code. |
 
+## TCP proxies
+
+Manages TCP proxies.
+
+![demo-tools2.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-tools2.gif)
+
+### Key bindings
+
+If you would like to define [key bindings](https://code.visualstudio.com/docs/getstarted/keybindings) for quick access, you can use the following command:
+
+| Name | Description |
+| ---- | ----------- |
+| `ego.power-tools.tcpProxies` | Opens the list of sub commands for handling TCP proxies. |
