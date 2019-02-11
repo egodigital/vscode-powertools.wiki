@@ -11,4 +11,6 @@
   * [Scripts](Scripts)
   * [Startups](Startups)
   * [Tools](Tools)
+    * [Code execution](Tools#code-execution)
+    * [TCP proxies](Tools#tcp-proxies)
   * [Values](Values)
