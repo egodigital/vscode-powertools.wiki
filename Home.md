@@ -14,4 +14,6 @@ A repository with code examples can be found at [vscode-powertools-samples](http
 * [Scripts](Scripts)
 * [Startups](Startups)
 * [Tools](Tools)
+  * [Code execution](Tools#code-execution)
+  * [TCP proxies](Tools#tcp-proxies)
 * [Values](Values)
