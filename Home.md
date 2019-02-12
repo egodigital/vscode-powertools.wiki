@@ -3,6 +3,9 @@
 A repository with code examples can be found at [vscode-powertools-samples](https://github.com/egodigital/vscode-powertools-samples).
 
 * [Apps](Apps)
+  * [Global apps](Apps#global-apps)
+  * [Workspace apps](Apps#workspace-apps)
+  * [App stores](Apps#app-stores)
 * [Buttons](Buttons)
 * [Commands](Commands)
 * [Conditional Settings](Conditional%20Settings)
