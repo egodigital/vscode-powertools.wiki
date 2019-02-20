@@ -84,12 +84,28 @@ Converts a value to a [Buffer](https://nodejs.org/api/buffer.html), if needed.
 $buff('Hello, TM!', 'utf8')
 ```
 
+#### $cb(val)
+
+Copies a value to clipboard.
+
+```javascript
+$cb("TM+MK")
+```
+
 #### $cmd(id, ...args)
 
 Executes a [Visual Studio Code command](https://code.visualstudio.com/api/references/commands).
 
 ```javascript
 $cmd("editor.action.selectAll")
+```
+
+#### $cmyk(cOrHex, m?, y?, k?)
+
+Converts CMYK color from or to hex.
+
+```javascript
+$cmyk(167, 255, 4)
 ```
 
 #### $compile()
@@ -168,6 +184,14 @@ Hashes a value.
 
 ```javascript
 $hash("sha1", "TM+MK")
+```
+
+#### $hsl(hOrHex, s?, l?)
+
+Converts HSL color from or to hex.
+
+```javascript
+$hsl(1, 2, 3)
 ```
 
 #### $htmldec(val)
@@ -296,6 +320,14 @@ Reads data from a file. Relative paths will be mapped to the directory of the cu
 
 ```javascript
 $read("myFile.txt")
+```
+
+#### $rgb(rOrHex, g?, b?)
+
+Converts RGB color from or to hex.
+
+```javascript
+$rgb(5, 9, 79)
 ```
 
 #### $res(val, mapper?)
