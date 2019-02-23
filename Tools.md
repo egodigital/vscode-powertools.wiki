@@ -282,6 +282,14 @@ Starts a HTTP PATCH request.
 $PATCH("https://example.com/users/19790905")
 ```
 
+#### $polyline(val)
+
+Converts from and to [polyline](https://developers.google.com/maps/documentation/utilities/polylinealgorithm).
+
+```javascript
+$polyline("_p~iF~ps|U_ulLnnqC_mqNvxq`@")
+```
+
 #### $POST(url, body?, headers?)
 
 Starts a HTTP POST request.
@@ -470,6 +478,14 @@ If you would like to define [key bindings](https://code.visualstudio.com/docs/ge
 | Name | Description |
 | ---- | ----------- |
 | `ego.power-tools.codeExecution` | Opens the input box for executing JavaScript code. |
+
+## Generate TypeScript Code
+
+Generates TypeScript code from JSON or JavaScript code (this command is only available, if you have an active JSON or JavaScript editor).
+
+![demo-tools3.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-tools3.gif)
+
+**Keep in mind: JavaScript code will be executed and NOT parsed as JSON documents!**
 
 ## TCP proxies
 
