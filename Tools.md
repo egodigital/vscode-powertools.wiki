@@ -108,6 +108,14 @@ Converts CMYK color from or to hex.
 $cmyk(167, 255, 4)
 ```
 
+#### $code(val, lang?)
+
+Handles a value as string to display it in a webview with syntax highlight.
+
+```javascript
+$code("const TM = \'1979-09-05\';\\n\\nalert(TM);", "javascript")
+```
+
 #### $compile()
 
 Compiles the code in the active editor and opens the result in a new one.
@@ -210,6 +218,14 @@ Handles a values as string, and encodes the HTML entities.
 $htmlenc("<tm>")
 ```
 
+#### $img(val)
+
+Handles a value as image and displays it.
+
+```javascript
+$img( $load("https://www.e-go-mobile.com/site/assets/files/1965/batch_ego_life_website_weiss-1600x550px.jpg") )
+```
+
 #### $ip(version6?, timeout?)
 
 Tries to detect the public IP address.
@@ -232,6 +248,14 @@ Tries to detect the public IP address (version 6).
 
 ```javascript
 $ip6
+```
+
+#### $load(uri, headers?)
+
+Loads data from an URI.
+
+```javascript
+$load("https://www.e-go-mobile.com/site/assets/files/1965/batch_ego_life_website_weiss-1600x550px.jpg")
 ```
 
 #### $ltrim(val)
@@ -392,6 +416,14 @@ Returns a value or object as string that is NOT `(null)` and NOT `(undefined)`.
 
 ```javascript
 $str(5979 + 23979)
+```
+
+#### $tab(val)
+
+Opens a value as text in a new editor tab.
+
+```javascript
+$tab("TM+MK")
 ```
 
 #### $trim(val)
