@@ -218,12 +218,12 @@ Handles a values as string, and encodes the HTML entities.
 $htmlenc("<tm>")
 ```
 
-#### $img(val)
+#### $img(dataOrUrl)
 
-Handles a value as image and displays it.
+Handles a value as image (or image url) and displays it.
 
 ```javascript
-$img( $load("https://www.e-go-mobile.com/site/assets/files/1965/batch_ego_life_website_weiss-1600x550px.jpg") )
+$img( "https://www.e-go-mobile.com/site/assets/files/1965/batch_ego_life_website_weiss-1600x550px.jpg" )
 ```
 
 #### $ip(version6?, timeout?)
