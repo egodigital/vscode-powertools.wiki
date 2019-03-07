@@ -19,5 +19,6 @@ A repository with code examples can be found at [vscode-powertools-samples](http
 * [Tools](Tools)
   * [Code execution](Tools#code-execution)
   * [Generate TypeScript Code](Tools#generate-typescript-code)
+  * [Send To](Tools#send-to)
   * [TCP proxies](Tools#tcp-proxies)
 * [Values](Values)
