@@ -519,6 +519,22 @@ Generates [TypeScript](https://www.typescriptlang.org/) code from JSON or JavaSc
 
 **Keep in mind: JavaScript code will be executed and NOT parsed as JSON documents!**
 
+## Send To
+
+Sends the file of the currently, active editor to a destination.
+
+Currently supported are:
+
+* [Slack](https://slack.com)
+
+### Key bindings
+
+If you would like to define [key bindings](https://code.visualstudio.com/docs/getstarted/keybindings) for quick access, you can use the following command:
+
+| Name | Description |
+| ---- | ----------- |
+| `ego.power-tools.sendTo` | Opens the list of sub commands for send the current file to a destination. |
+
 ## TCP proxies
 
 Manages TCP proxies.
