@@ -226,6 +226,14 @@ Handles a value as image (or image url) and displays it.
 $img( "https://www.e-go-mobile.com/site/assets/files/1965/batch_ego_life_website_weiss-1600x550px.jpg" )
 ```
 
+#### $insert(val)
+
+Handles a value as string and inserts it into the selected text (or cursor) of the currently opened text editor.
+
+```javascript
+$insert( $uuid )
+```
+
 #### $ip(version6?, timeout?)
 
 Tries to detect the public IP address.
