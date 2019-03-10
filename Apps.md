@@ -24,7 +24,7 @@ The following files will be created:
 | `index.js` | The [Node.js script](https://nodejs.org/) that is used as a bridge between [Visual Studio Code](https://code.visualstudio.com/api/references/vscode-api) and the [web view](https://code.visualstudio.com/api/extension-guides/webview). |
 | `LICENSE` | The license, you would like to use for your app. |
 | `package.json` | The package file, with all meta data. This is also required, if you need additional [npm packages](https://www.npmjs.com/) for your app. |
-| `README.md` | Describe your file here (with [Markdown](https://en.wikipedia.org/wiki/Markdown)). |
+| `README.md` | Describe your app here (with [Markdown](https://en.wikipedia.org/wiki/Markdown)). |
 | `view.ejs` | Renders the HTML source code for the web view. s. [ejs](https://www.npmjs.com/package/ejs) for more information. |
 
 ### Package your app
