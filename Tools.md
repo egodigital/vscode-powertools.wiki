@@ -282,6 +282,17 @@ Handles data as string and converts to lower case characters.
 $lower('tm + MK')
 ```
 
+#### $map(...locs)
+
+Handles geo locations and displays markers on a map.
+
+```javascript
+$map("ik}tH{a|c@pg@gvO")
+$map([50.782131, 6.047182], [50.775635, 6.132818])
+$map({ lat: 50.782131, lng: 6.047182 }, { lat: 50.775635, lng: 6.132818 })
+$map({ lat: 51.782131, lng: 7.047182 }, [51.775635, 7.132818], "ik}tH{a|c@pg@gvO")
+```
+
 #### $md(markdown)
 
 Handles a value as [Markdown](https://github.com/showdownjs/showdown) string.
