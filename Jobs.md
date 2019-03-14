@@ -136,4 +136,4 @@ Runs a shell command.
 | `tooltip`<sup>1</sup> | The tooltip text. | no |
 
 <sup>1 supports [placeholders](Values)</sup><br />
-<sup>2 supports [icons](https://octicons.github.com/)</sup>
+<sup>2 supports [icons](Icons)</sup>
