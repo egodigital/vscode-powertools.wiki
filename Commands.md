@@ -39,31 +39,32 @@ exports.execute = async (args) => {
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
 | `button` | Defines an optional button, which executes the command. | no |
-| `description`<sup>*</sup> | A description for the command. | no |
+| `description`<sup>1</sup> | A description for the command. | no |
 | `forFile` | Indicates if that command can be executed for a current or selected file or not (s. [File explorer and context menus](#file-explorer-and-context-menus)). Default: `(false)` | no |
 | `forFolder` | Indicates if that command can be executed for a current or selected folder or not (s. [File explorer and context menus](#file-explorer-and-context-menus)). Default: `(false)` | no |
 | `if` | (JavaScript) Code that checks if command is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
-| `name`<sup>*</sup> | The (display) name for the GUI. | no |
+| `name`<sup>1</sup> | The (display) name for the GUI. | no |
 | `onCreated` | The (JavaScript) code to executed after command has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `onDestroyed` | The (JavaScript) code to executed after command has been destroyed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `options` | Options for the script. | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
-| `script`<sup>*</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
+| `script`<sup>1</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup>
 
 ### button
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `color`<sup>*</sup> | The RGB text color. | no |
+| `color`<sup>1</sup> | The RGB text color. | no |
 | `isRight` | Display button one the right side or not. Default: `(false)` | no |
 | `priority` | A (numeric) value that defines the priority, the button should be displayed with. | no |
-| `text`<sup>*</sup> | The (display) text. | no |
-| `tooltip`<sup>*</sup> | The tooltip text. | no |
+| `text`<sup>1</sup> <sup>2</sup> | The (display) text. | no |
+| `tooltip`<sup>1</sup> | The tooltip text. | no |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup><br />
+<sup>2 supports [icons](https://octicons.github.com/)</sup>
 
 ### File explorer and context menus
 
