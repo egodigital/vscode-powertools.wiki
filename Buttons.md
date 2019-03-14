@@ -41,7 +41,7 @@ exports.execute = async (args) => {
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
 | `action` | The action to invoke. | yes |
-| `color`<sup>*</sup> | The RGB text color. | no |
+| `color`<sup>1</sup> | The RGB text color. | no |
 | `if` | (JavaScript) Code that checks if button is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `isRight` | Display button one the right side or not. Default: `(false)` | no |
@@ -49,10 +49,11 @@ exports.execute = async (args) => {
 | `onDestroyed` | The (JavaScript) code to executed after button has been destroyed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `priority` | A (numeric) value that defines the priority, the button should be displayed with. | no |
-| `text`<sup>*</sup> | The (display) text. | no |
-| `tooltip`<sup>*</sup> | The tooltip text. | no |
+| `text`<sup>1</sup> <sup>2</sup> | The (display) text. | no |
+| `tooltip`<sup>1</sup> | The tooltip text. | no |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup><br />
+<sup>2 supports [icons](https://octicons.github.com/)</sup>
 
 ### action
 
@@ -84,9 +85,9 @@ Runs a [Node.js](https://nodejs.org/) based script file.
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
 | `options` | Options for the script. | no |
-| `script`<sup>*</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
+| `script`<sup>1</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup>
 
 #### Shell commands
 
@@ -111,9 +112,9 @@ Runs a shell command.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `command`<sup>*</sup> | The command that should be run. | no |
-| `cwd`<sup>*</sup> | The working directory. Relative paths will be mapped to the workspace root folder. Default: (workspace root folder) | no |
+| `command`<sup>1</sup> | The command that should be run. | no |
+| `cwd`<sup>1</sup> | The working directory. Relative paths will be mapped to the workspace root folder. Default: (workspace root folder) | no |
 | `silent` | Do not write result to output. Default: `(true)` | no |
 | `wait` | Wait until command has been executed or not. Default: `(true)` | no |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup>
