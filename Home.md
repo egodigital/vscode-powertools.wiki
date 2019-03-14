@@ -12,6 +12,7 @@ A repository with code examples can be found at [vscode-powertools-samples](http
 * [Events](Events)
 * [Executable Settings](Executable%20Settings)
 * [Global Settings](Global%20Settings)
+* [Icons](Icons)
 * [Import Settings](Import%20Settings)
 * [Jobs](Jobs)
 * [Scripts](Scripts)
