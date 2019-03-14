@@ -101,10 +101,10 @@ A file has been changed.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `exclude`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
-| `files`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+| `exclude`<sup>1</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>1</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup>
 
 ##### file.created
 
@@ -130,10 +130,10 @@ A file has been created.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `exclude`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
-| `files`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+| `exclude`<sup>1</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>1</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup>
 
 ##### file.deleted
 
@@ -159,10 +159,10 @@ A file has been deleted.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `exclude`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
-| `files`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+| `exclude`<sup>1</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>1</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup>
 
 ##### file.saved
 
@@ -188,10 +188,10 @@ A file has been saved from the editor by user.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `exclude`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
-| `files`<sup>*</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
+| `exclude`<sup>1</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are excluded. | no |
+| `files`<sup>1</sup> | One or more [glob patterns](https://github.com/isaacs/minimatch), that define what files are included. Default: `**` | no |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup>
 
 #### action
 
@@ -224,6 +224,6 @@ Runs a [Node.js](https://nodejs.org/) based script file.
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
 | `options` | Options for the script. | no |
-| `script`<sup>*</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
+| `script`<sup>1</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup>
