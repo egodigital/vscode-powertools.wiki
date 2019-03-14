@@ -159,7 +159,7 @@ $emojis("heart")
 Handles data as Excel workbook and displays its data.
 
 ```javascript
-$exec("https://example.com/myWorkbook.xlsx")
+$excel("https://example.com/myWorkbook.xlsx")
 ```
 
 #### $exec()
