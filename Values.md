@@ -87,7 +87,6 @@ You can define the value directly or define an object that supports the followin
 
 Executes (JavaScript) code and uses its result as value.
 
-
 ```json
 {
     "ego.power-tools": {
@@ -167,9 +166,9 @@ exports.getValue = (args) => {
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
 | `options` | Options for the script. | no |
-| `script`<sup>*</sup> | The path to the script to execute. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
+| `script`<sup>1</sup> | The path to the script to execute. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
 
-<sup>* supports placeholders</sup>
+<sup>1 supports [placeholders](Values)</sup>
 
 **Keep in mind that `getValue()` has to run synchronous!**
 
@@ -192,11 +191,11 @@ Provides a value by running a shell command.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `command`<sup>*</sup> | The command to execute. | yes |
-| `cwd`<sup>*</sup> | The custom working directory. | no |
+| `command`<sup>1</sup> | The command to execute. | yes |
+| `cwd`<sup>1</sup> | The custom working directory. | no |
 | `trim` | Trim result or not. Default: `(true)` | no |
 
-<sup>* supports placeholders</sup>
+<sup>1 supports [placeholders](Values)</sup>
 
 #### Static values
 
