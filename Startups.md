@@ -41,8 +41,6 @@ exports.execute = async (args) => {
 | `platforms` | A list of one or more platform IDs, where the startup should be run on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `type` | The type. Currently supports: `script` and `shell`. Default: `shell` | no |
 
-<sup>* supports [placeholders](Values)</sup>
-
 ### Scripts
 
 Runs a [Node.js](https://nodejs.org/) based script file.
@@ -63,9 +61,9 @@ Runs a [Node.js](https://nodejs.org/) based script file.
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
 | `options` | Options for the script. | no |
-| `script`<sup>*</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
+| `script`<sup>1</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup>
 
 ### Shell commands
 
@@ -86,9 +84,9 @@ Runs a shell command.
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `command`<sup>*</sup> | The command that should be run. | no |
-| `cwd`<sup>*</sup> | The working directory. Relative paths will be mapped to the workspace root folder. Default: (workspace root folder) | no |
+| `command`<sup>1</sup> | The command that should be run. | no |
+| `cwd`<sup>1</sup> | The working directory. Relative paths will be mapped to the workspace root folder. Default: (workspace root folder) | no |
 | `silent` | Do not write result to output. Default: `(true)` | no |
 | `wait` | Wait until command has been executed or not. Default: `(true)` | no |
 
-<sup>* supports [placeholders](Values)</sup>
+<sup>1 supports [placeholders](Values)</sup>
