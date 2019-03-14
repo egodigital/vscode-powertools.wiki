@@ -52,7 +52,7 @@ exports.execute = async (args) => {
 | `script`<sup>1</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
 
 <sup>1 supports [placeholders](Values)</sup><br />
-<sup>2 supports [icons](https://octicons.github.com/)</sup>
+<sup>2 supports [icons](Icons)</sup>
 
 ### button
 
@@ -65,7 +65,7 @@ exports.execute = async (args) => {
 | `tooltip`<sup>1</sup> | The tooltip text. | no |
 
 <sup>1 supports [placeholders](Values)</sup><br />
-<sup>2 supports [icons](https://octicons.github.com/)</sup>
+<sup>2 supports [icons](Icons)</sup>
 
 ### File explorer and context menus
 
