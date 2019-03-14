@@ -154,6 +154,14 @@ Returns a list of [emojis](https://www.npmjs.com/package/node-emoji), by using a
 $emojis("heart")
 ```
 
+#### $excel()
+
+Handles data as Excel workbook and displays its data.
+
+```javascript
+$exec("https://example.com/myWorkbook.xlsx")
+```
+
 #### $exec()
 
 Executes the code in the currently running editor.
