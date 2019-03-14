@@ -45,7 +45,7 @@ To start or stop jobs, press `F1`, select `Power Tools: Jobs` and choose the one
 | ---- | ----------- | :-------: |
 | `action` | The action to invoke. | yes |
 | `autoStart` | Run job on startup or not. Default: `(true)` | no |
-| `button` | Settings for an optional button to start or stop the job. | no |
+| `button` | Settings for an optional [button](#button) to start or stop the job. | no |
 | `description`<sup>1</sup> | A description for the job. | no |
 | `format`<sup>1</sup> | The format of `time` setting. Current supports: `crontab`. Default: `crontab` | no |
 | `if` | (JavaScript) Code that checks if job is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
