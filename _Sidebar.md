@@ -9,6 +9,7 @@
   * [Events](Events)
   * [Executable Settings](Executable%20Settings)
   * [Global Settings](Global%20Settings)
+  * [Icons](Icons)
   * [Import Settings](Import%20Settings)
   * [Jobs](Jobs)
   * [Scripts](Scripts)
