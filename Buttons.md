@@ -43,7 +43,7 @@ exports.execute = async (args) => {
 | `action` | The action to invoke. | yes |
 | `color`<sup>1</sup> | The RGB text color. | no |
 | `if` | (JavaScript) Code that checks if button is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
-| `ifFile` | The regular expression, that checks if that button should be visible for an active editor or not. | no |
+| `ifFile` | The regular expression, that checks if that button should be visible for an active editor or not. Path separators will always be converted to `/`, even in Windows. | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `isRight` | Display button one the right side or not. Default: `(false)` | no |
 | `onCreated` | The (JavaScript) code to executed after button has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
