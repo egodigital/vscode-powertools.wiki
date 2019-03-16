@@ -76,6 +76,8 @@ The (JavaScript) code to executed after active editor has changed.
 }
 ```
 
+The provides a [value](Values), called `button`, which can be accessed via `$v` and implemented the [CodeButton](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.codebutton.html) interface.
+
 ## Documentation
 
 ### Constants
