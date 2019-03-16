@@ -76,7 +76,7 @@ The (JavaScript) code to executed after active editor has changed.
 }
 ```
 
-The event provides a [value](Values), called `button`, which can be accessed via [$v](#v) and implements the [CodeButton](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.codebutton.html) interface.
+The event provides an additional [value](Values), called `button`, which can be accessed via [$v](#v) and implements the [CodeButton](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.codebutton.html) interface.
 
 ## Documentation
 
