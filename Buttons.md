@@ -120,3 +120,28 @@ Runs a shell command.
 | `wait` | Wait until command has been executed or not. Default: `(true)` | no |
 
 <sup>1 supports [placeholders](Values)</sup>
+
+#### Visual Studio Code commands
+
+Runs a [Visual Studio Code command](https://code.visualstudio.com/api/references/commands).
+
+```javascript
+{
+    "ego.power-tools": {
+        "buttons": [
+            {
+                "text": "Toggle Zen Mode",
+                "action": {
+                    "type": "command",
+                    "command": "workbench.action.toggleZenMode"
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description | Required? | 
+| ---- | ----------- | :-------: |
+| `arguments` | A list of optional arguments to parse. | no |
+| `command` | The ID of the [command](https://code.visualstudio.com/api/references/commands). | yes |
