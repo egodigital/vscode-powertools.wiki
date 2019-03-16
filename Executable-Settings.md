@@ -69,7 +69,7 @@ The (JavaScript) code to executed after active editor has changed.
                     "script": "mybutton.js"
                 },
 
-                "onEditorChanged": " $v['button'].update()"
+                "onEditorChanged": " $v['button'].update() "
             }
         ]
     }
