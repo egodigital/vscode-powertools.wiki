@@ -54,6 +54,10 @@ For settings like [apps](https://github.com/egodigital/vscode-powertools/wiki/Ap
 }
 ```
 
+## onEditorChanged
+
+The (JavaScript) code to executed after active editor has changed.
+
 ## Documentation
 
 ### Constants
