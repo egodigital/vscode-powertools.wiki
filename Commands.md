@@ -43,7 +43,7 @@ exports.execute = async (args) => {
 | `forFile` | Indicates if that command can be executed for a current or selected file or not (s. [File explorer and context menus](#file-explorer-and-context-menus)). Default: `(false)` | no |
 | `forFolder` | Indicates if that command can be executed for a current or selected folder or not (s. [File explorer and context menus](#file-explorer-and-context-menus)). Default: `(false)` | no |
 | `if` | (JavaScript) Code that checks if command is available or not. s. [Conditional Settings](Conditional%20Settings) | no |
-| `ifFile` | The regular expression, that checks if that button should be visible for an active editor or not. | no |
+| `ifFile` | The regular expression, that checks if that button should be visible for an active editor or not. [Path separators](https://nodejs.org/api/path.html#path_path_sep) will always be converted to `/`, even in Windows. | no |
 | `importValues` | Defines a list of properties, which uses [(external) values](Values) for itself. s. [Import Settings](Import%20Settings) | no |
 | `name`<sup>1</sup> <sup>2</sup> | The (display) name for the GUI. | no |
 | `onCreated` | The (JavaScript) code to executed after command has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
