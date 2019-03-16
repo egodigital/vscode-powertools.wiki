@@ -58,6 +58,24 @@ For settings like [apps](https://github.com/egodigital/vscode-powertools/wiki/Ap
 
 The (JavaScript) code to executed after active editor has changed.
 
+```json
+{
+    "ego.power-tools": {
+        "buttons": [
+            {
+                "text": "Button: ${activeFile}",
+                "action": {
+                    "type": "script",
+                    "script": "mybutton.js"
+                },
+
+                "onEditorChanged": " $v['button'].update() "
+            }
+        ]
+    }
+}
+```
+
 ## Documentation
 
 ### Constants
