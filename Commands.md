@@ -48,7 +48,6 @@ exports.execute = async (args) => {
 | `name`<sup>1</sup> <sup>2</sup> | The (display) name for the GUI. | no |
 | `onCreated` | The (JavaScript) code to executed after command has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `onDestroyed` | The (JavaScript) code to executed after command has been destroyed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
-| `onEditorChanged` | The (JavaScript) code to executed after active editor has changed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oneditorchanged) | no |
 | `options` | Options for the script. | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `script`<sup>1</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
@@ -62,6 +61,7 @@ exports.execute = async (args) => {
 | ---- | ----------- | :-------: |
 | `color`<sup>1</sup> | The RGB text color. | no |
 | `isRight` | Display button one the right side or not. Default: `(false)` | no |
+| `onEditorChanged` | The (JavaScript) code to executed after active editor has changed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oneditorchanged) | no |
 | `priority` | A (numeric) value that defines the priority, the button should be displayed with. | no |
 | `text`<sup>1</sup> <sup>2</sup> | The (display) text. | no |
 | `tooltip`<sup>1</sup> | The tooltip text. | no |
