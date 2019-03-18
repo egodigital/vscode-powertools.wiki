@@ -58,6 +58,8 @@ For settings like [apps](https://github.com/egodigital/vscode-powertools/wiki/Ap
 
 The (JavaScript) code to executed after active editor has changed.
 
+That event is available for [buttons](Buttons) and [command buttons](Commands#button).
+
 ```json
 {
     "ego.power-tools": {
