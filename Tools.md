@@ -519,6 +519,14 @@ Writes data to a file. Relative paths will be mapped to the directory of the cur
 $write("myFile.txt", "Data to write. Can be a string, stream or buffer")
 ```
 
+#### $yaml(val)
+
+Handles a value as [YAML string](https://en.wikipedia.org/wiki/YAML) and returns it as object.
+
+```javascript
+$yaml( $load("https://raw.githubusercontent.com/swagger-api/swagger-samples/master/java/inflector-dropwizard-guice/src/main/swagger/swagger.yaml") )
+```
+
 ### Modules
 
 Name | Description | Example
