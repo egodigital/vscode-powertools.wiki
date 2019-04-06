@@ -84,9 +84,9 @@ Converts a value to a [Buffer](https://nodejs.org/api/buffer.html), if needed.
 $buff('Hello, TM!', 'utf8')
 ```
 
-#### $cb(val)
+#### $cb(val?)
 
-Copies a value to clipboard.
+Copies a value to clipboard or returns the current (text) value, if no argument is defined.
 
 ```javascript
 $cb("TM+MK")
