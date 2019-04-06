@@ -77,6 +77,26 @@ A document has been opened in the editor.
 }
 ```
 
+```javascript
+exports.execute = async (args) => {
+    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.documentopenedeventactionscriptarguments.html
+
+    const path = require('path');
+
+    // s. https://code.visualstudio.com/api/references/vscode-api
+    const vscode = args.require('vscode');
+
+    vscode.window.showInformationMessage(
+        `The following file has been opened: ${ 
+            path.relative(
+                __dirname + '/..',
+                args.file.fsPath
+            )
+         }`
+    );
+};
+```
+
 ##### file.changed
 
 A file has been changed.
