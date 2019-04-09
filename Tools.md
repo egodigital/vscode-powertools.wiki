@@ -212,7 +212,7 @@ $hsl(1, 2, 3)
 
 #### $htmldec(val)
 
-Handles a values as string, and decodes the HTML entities.
+Handles a value as string, and decodes the HTML entities.
 
 ```javascript
 $htmldec("5979 &gt; 23979")
@@ -220,7 +220,7 @@ $htmldec("5979 &gt; 23979")
 
 #### $htmlenc(val)
 
-Handles a values as string, and encodes the HTML entities.
+Handles a value as string, and encodes the HTML entities.
 
 ```javascript
 $htmlenc("<tm>")
