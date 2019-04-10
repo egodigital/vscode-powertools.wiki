@@ -14,8 +14,6 @@ Then enter the name and description for your app and the extension will create a
 
 ![demo-apps1.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-apps1.gif)
 
-Open the new app by pressing `F1`, selecting `Power Tools: Apps`, choosing the command `Open App ...` and then starting it, by selecting the entry with the name of the app.
-
 The following files will be created:
 
 | Name | Description |
@@ -26,6 +24,8 @@ The following files will be created:
 | `package.json` | The package file, with all meta data. This is also required, if you need additional [npm packages](https://www.npmjs.com/) for your app. |
 | `README.md` | Describe your app here (with [Markdown](https://en.wikipedia.org/wiki/Markdown)). |
 | `view.ejs` | Renders the HTML source code for the web view. s. [ejs](https://www.npmjs.com/package/ejs) for more information. |
+
+Open the new app by pressing `F1`, selecting `Power Tools: Apps`, choosing the command `Open App ...` and then starting it, by selecting the entry with the name of the app.
 
 ### Package your app
 
