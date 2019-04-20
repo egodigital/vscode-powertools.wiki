@@ -7,7 +7,7 @@ The following features can be defined globally without having a relationship to 
 * [jobs](Jobs)
 * [placeholders / values](Values)
 
-Press `CTRL + ,` and edit the `settings.json`, by using the `ego.power-tools.user` property:
+Press `CTRL + ,` and edit the [settings.json](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations), by using the `ego.power-tools.user` property:
 
 ```json
 {
