@@ -235,6 +235,8 @@ A file is going to be saved.
 
 ```javascript
 exports.execute = async (args) => {
+    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.filewillsaveeventactionscriptarguments.html
+
     const path = require('path');
 
     // s. https://code.visualstudio.com/api/references/vscode-api
