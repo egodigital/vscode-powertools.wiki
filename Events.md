@@ -213,6 +213,44 @@ A file has been saved from the editor by user.
 
 <sup>1 supports [placeholders](Values)</sup>
 
+##### file.willsave
+
+A file is going to be saved.
+
+```javascript
+{
+    "ego.power-tools": {
+        "events": [
+            {
+                "type": "file.willsave",
+                "action": {
+                    "script": "my_event.js",
+                    "type": "script"
+                }
+            }
+        ]
+    }
+}
+```
+
+```javascript
+exports.execute = async (args) => {
+    const path = require('path');
+
+    // s. https://code.visualstudio.com/api/references/vscode-api
+    const vscode = args.require('vscode');
+
+    vscode.window.showInformationMessage(
+        `The following file is going to be saved: ${ 
+            path.relative(
+                __dirname + '/..',
+                args.file.fsPath
+            )
+         }`
+    );
+};
+```
+
 #### action
 
 | Name | Description | Required? | 
