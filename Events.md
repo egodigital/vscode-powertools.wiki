@@ -240,7 +240,7 @@ exports.execute = async (args) => {
     // s. https://code.visualstudio.com/api/references/vscode-api
     const vscode = args.require('vscode');
 
-    vscode.window.showInformationMessage(
+    await vscode.window.showInformationMessage(
         `The following file is going to be saved: ${ 
             path.relative(
                 __dirname + '/..',
@@ -250,6 +250,8 @@ exports.execute = async (args) => {
     );
 };
 ```
+
+The result of the script will work the same way, as [waitUntil()](https://code.visualstudio.com/api/references/vscode-api#TextDocumentWillSaveEvent.waitUntil) method.
 
 #### action
 
