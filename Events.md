@@ -53,7 +53,7 @@ exports.execute = async (args) => {
 | `onCreated` | The (JavaScript) code to executed after event has been created. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `onDestroyed` | The (JavaScript) code to executed after event has been destroyed. s. [Executable Settings](https://github.com/egodigital/vscode-powertools/wiki/Executable-Settings#oncreated-and-ondestroyed) | no |
 | `platforms` | A list of one or more platform IDs, where the event should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
-| `type` | The type. Current supports: `file.changed`, `file.created`, `file.deleted`, `file.saved` and `file.willsave`. Default: all | no |
+| `type` | The [type](#type). Current supports: `file.changed`, `file.created`, `file.deleted`, `file.saved` and `file.willsave`. Default: all | no |
 
 #### type
 
