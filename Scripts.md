@@ -162,7 +162,7 @@ Writes something as unparsed HTML code to the console.
 $writeHtml(`
 This is a <strong style="text-decoration: underline;">HTML message</strong>
 with some <span style="color: red;">red text</span> and an image:<br /><br />
-<img src="https://e-go-mobile.com/site/assets/files/1040/170311_e_go_life_vorne_pp_final_greyl_880_550-1.jpg">
+<img src="https://www.e-go-mobile.com/site/assets/files/1040/ego_life_website_rot-880x550.jpg">
 `);
 ```
 
@@ -184,7 +184,7 @@ $writeMarkdown(`
 
 ## Header 2
 
-![e.GO Life](https://e-go-mobile.com/site/assets/files/1040/ego_life_vorne_1600x550_rgb_web_kl-1.jpg)
+![e.GO Life](https://www.e-go-mobile.com/site/assets/files/1040/ego_life_website_rot-880x550.jpg)
 `);
 ```
 
