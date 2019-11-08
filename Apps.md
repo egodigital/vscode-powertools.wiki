@@ -283,7 +283,7 @@ By default, a [default app store](https://egodigital.github.io/vscode-powertools
 
 You can define an own, by pressing `F1` and choosing `Power Tools: Global Settings`.
 
-The JSON, that describes a store, uses the [AppStore interface](https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appstore.html).
+The JSON, that describes a store, uses the [AppStore interface](https://egodigital.github.io/vscode-powertools/interfaces/_contracts_.appstore.html).
 
 ## Key bindings
 
