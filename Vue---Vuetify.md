@@ -2,9 +2,7 @@ Instead of creating [apps](Apps) with [MD Bootstrap](https://mdbootstrap.com/) a
 
 ## Workspace apps
 
-First create a workspace app, as described [here](Apps#workspace-apps).
-
-You additionally have to define the `vue` property in the `settings.json` file with a value of `(true)`:
+Create an `apps` section, if needed, to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entries:
 
 ```json
 {
