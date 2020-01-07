@@ -92,7 +92,7 @@ exports.getHtml = (args) => {
     // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
 
     return args.readTextFile(
-        'my_vuetify_app.vue'
+        __dirname + '/my_vuetify_app.vue'
     );
 };
 ```
