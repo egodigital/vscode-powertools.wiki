@@ -14,18 +14,22 @@ Then enter the name and description for your app and the extension will create a
 
 ![demo-apps1.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-apps1.gif)
 
+First create a global app, as described [here](Apps#global-apps).
+
 The following files will be created:
 
 | Name | Description |
 | ---- | ----------- |
 | `.egoignore` | Is used to ignore the files, which should not be saved, when you create a package of the app. |
+| `app.vue` | The vue file, where you can define and setup your `<template>`, `<script>` and `<style>` tags. |
 | `index.js` | The [Node.js script](https://nodejs.org/) that is used as a bridge between [Visual Studio Code](https://code.visualstudio.com/api/references/vscode-api) and the [web view](https://code.visualstudio.com/api/extension-guides/webview). |
 | `LICENSE` | The license, you would like to use for your app. |
-| `package.json` | The package file, with all meta data. This is also required, if you need additional [npm packages](https://www.npmjs.com/) for your app. |
+| `package.json` | The package file, with all meta data. This is also required, if you need additional [npm packages](https://www.npmjs.com/) for your app.<br />In that case the file contains a `vue` property with a `(true)` value, which indicates to use Vue instead of jQuery. |
 | `README.md` | Describe your app here (with [Markdown](https://en.wikipedia.org/wiki/Markdown)). |
-| `view.ejs` | Renders the HTML source code for the web view. s. [ejs](https://www.npmjs.com/package/ejs) for more information. |
 
 Open the new app by pressing `F1`, selecting `Power Tools: Apps`, choosing the command `Open App ...` and then starting it, by selecting the entry with the name of the app.
+
+For more information, have a look at the [Vue / Vuetify page](Vue%20%2F%20Vuetify).
 
 ### Package your app
 
