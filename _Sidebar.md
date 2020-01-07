@@ -2,7 +2,7 @@
   * [Apps](Apps)
     * [Global apps](Apps#global-apps)
     * [Workspace apps](Apps#workspace-apps)
-    * [Vue / Vuetify](vue-vuetify)
+    * [Vue / Vuetify](Vue%20%2F%20Vuetify)
     * [App stores](Apps#app-stores)
   * [Buttons](Buttons)
   * [Commands](Commands)
