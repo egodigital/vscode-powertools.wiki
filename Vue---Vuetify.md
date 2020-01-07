@@ -1,5 +1,9 @@
 Instead of creating [apps](Apps) with [MD Bootstrap](https://mdbootstrap.com/) and [jQuery](http://youmightnotneedjquery.com/), you can also implement them in [Vue](https://vuejs.org/) and [Vuetify](https://vuetifyjs.com/).
 
+## Global apps
+
+s. [Global apps](Apps#global-apps)
+
 ## Workspace apps
 
 Create an `apps` section, if needed, to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entries:
