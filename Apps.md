@@ -49,6 +49,8 @@ Press `F1`, select `Power Tools: Apps` and choose the command `Install App ...` 
 
 Instead of creating a global app, you are also able to define an app only for a workspace.
 
+If you prefer [Vue](https://vuetifyjs.com/), have a look at the [Vue / Vuetify](Vue%20%2F%20Vuetify#workspace-apps) page.
+
 Create an `apps` section to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entry:
 
 ```json
