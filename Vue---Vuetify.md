@@ -14,7 +14,7 @@ The following files will be created:
 | `app.vue` | The vue file, where you can define and setup your `<template>`, `<script>` and `<style>` tags. |
 | `index.js` | The [Node.js script](https://nodejs.org/) that is used as a bridge between [Visual Studio Code](https://code.visualstudio.com/api/references/vscode-api) and the [web view](https://code.visualstudio.com/api/extension-guides/webview). |
 | `LICENSE` | The license, you would like to use for your app. |
-| `package.json` | The package file, with all meta data. This is also required, if you need additional [npm packages](https://www.npmjs.com/) for your app. |
+| `package.json` | The package file, with all meta data. This is also required, if you need additional [npm packages](https://www.npmjs.com/) for your app.<br />In that case the file contains a `vue` property with a `(true)` value, which indicates to use Vue instead of jQuery. |
 | `README.md` | Describe your app here (with [Markdown](https://en.wikipedia.org/wiki/Markdown)). |
 
 ## Workspace apps
