@@ -124,7 +124,7 @@ const PAGE = {
         // this is a special hook, used by the extension
         // to receive message from code-behind (.js file), which
         // directly connected to Visual Studio Code instance
-        onCommand(command, data) {
+        onCommand: function(command, data) {
             // command => The name of the command
             //            from 'onEvent' function in '.js' file
             // data    => The (optional) data
