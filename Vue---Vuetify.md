@@ -57,7 +57,7 @@ exports.onEvent = async (args) => {
                 // been post a (command) message
                 if ('hello_from_webview_command' === args.data.command) {
                     // this has been send from
-                    // 'ego_on_loaded()' function
+                    // 'mounted()' hook
                     // in 'my_vuetify_app.vue'
 
                     vscode.window.showInformationMessage(
@@ -133,6 +133,15 @@ const PAGE = {
             this.last_message_from_js_file =
                 'From "my_vuetify_app.js": ' + JSON.stringify([command, data], null, 2);
         },
+    },
+
+    mounted: function() {
+        // this sends data to
+        // 'onEvent' function of
+        // 'my_vuetify_app.js' file
+        this.post('hello_from_webview_command', {
+            'message': 'Hello, Echo!'
+        });
     },
 };
 
