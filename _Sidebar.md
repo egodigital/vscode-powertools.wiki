@@ -3,7 +3,6 @@
     * [Global apps](Apps#global-apps)
     * [Workspace apps](Apps#workspace-apps)
     * [Vue / Vuetify](Vue%20%2F%20Vuetify)
-      * [Global apps](Vue%20%2F%20Vuetify#global-apps)
       * [Workspace apps](Vue%20%2F%20Vuetify#workspace-apps)
     * [App stores](Apps#app-stores)
   * [Buttons](Buttons)
