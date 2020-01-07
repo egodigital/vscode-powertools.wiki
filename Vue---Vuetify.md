@@ -110,9 +110,9 @@ Then setup a `my_vuetify_app.vue` file, in the same directory as the code-behind
 
 <script>
 
-// the page searches for a 'PAGE' variable or constant
-// which contains an object, which works the same way as described
-// here: https://vuejs.org/v2/guide/instance.html
+// the page searches for a 'PAGE' variable or constant, which
+// contains an object, that works the same way as described here:
+// https://vuejs.org/v2/guide/instance.html
 const PAGE = {
     data: function() {
         return {
