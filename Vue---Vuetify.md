@@ -122,8 +122,8 @@ const PAGE = {
 
     methods: {
         // this is a special hook, used by the extension
-        // to receive message from code-behind (.js file), which
-        // directly connected to Visual Studio Code instance
+        // to receive messages from code-behind (.js file), which
+        // is directly connected to Visual Studio Code instance
         onCommand: function(command, data) {
             // command => The name of the command
             //            from 'onEvent' function in '.js' file
