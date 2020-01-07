@@ -14,8 +14,6 @@ Then enter the name and description for your app and the extension will create a
 
 ![demo-apps1.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-apps1.gif)
 
-First create a global app, as described [here](Apps#global-apps).
-
 The following files will be created:
 
 | Name | Description |
