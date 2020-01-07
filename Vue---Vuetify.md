@@ -19,7 +19,7 @@ The following files will be created:
 
 ## Workspace apps
 
-Creating a workspace app, you do the same things as described [here](Apps#workspace-apps).
+First create a workspace app, as described [here](Apps#workspace-apps).
 
 You additionally have to define the `vue` property in the `settings.json` file with a value of `(true)`:
 
