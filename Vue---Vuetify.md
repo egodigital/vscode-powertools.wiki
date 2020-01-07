@@ -90,7 +90,7 @@ Then setup a `my_vuetify_app.vue` file, in the same directory as the code-behind
     <v-container fluid>
         <h1>My Vuetify app</h1>
 
-        <pre class="ego-test">{{ last_message_from_js_file }}</pre>
+        <pre id="ego-test">{{ last_message_from_js_file }}</pre>
     </v-container>
 </template>
 
