@@ -157,3 +157,46 @@ const PAGE = {
 
 </style>
 ````
+
+## Scripting
+
+### Web View
+
+#### Build in Vue methods
+
+##### log( msg )
+
+Logs a message.
+
+##### openUrl( url, text )
+
+Asks the user in Visual Studio Code, if an external URL should be opened.
+
+##### post( command, data )
+
+Posts a command with (optional) data from the web view to the app (script).
+
+#### Functions
+
+s. [app.vuetify.js](https://github.com/egodigital/vscode-powertools/blob/master/src/res/js/app.vuetify.js)
+
+##### ego_is_nil( val )
+
+Checks if a value is `null` or `undefined`.
+
+##### ego_log( msg )
+
+Logs a message.
+
+##### ego_open_external_url( url, text )
+
+Asks the user in Visual Studio Code, if an external URL should be opened.
+
+##### ego_post( command, data )
+
+Posts a command with (optional) data from the web view to the app (script).
+
+##### ego_to_string( val )
+
+Converts a value to a string, which is NOT `null` or `undefined`.
+
