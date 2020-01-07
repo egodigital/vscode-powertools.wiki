@@ -162,7 +162,7 @@ const PAGE = {
 
 ### Web View
 
-#### Build in Vue methods
+#### Build-in Vue methods
 
 ##### log( msg )
 
