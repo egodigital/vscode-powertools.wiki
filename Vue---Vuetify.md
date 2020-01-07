@@ -19,4 +19,132 @@ The following files will be created:
 
 ## Workspace apps
 
-@TODO
+Creating a workspace app, you do the same things as described [here](Apps#workspace-apps).
+
+You additionally have to define the `vue` property in the `settings.json` file with a value of `(true)`:
+
+```json
+{
+    "ego.power-tools": {
+        "apps": [
+            {
+                "name": "My Vuetify app",
+                "description": "My awesome Vuetify app",
+                "script": "my_vuetify_app.js",
+
+                "vue": true
+            }
+        ]
+    }
+}
+````
+
+For that example first create the `my_vuetify_app.js` file in your `.vscode` folder and use the following skeleton:
+
+```javascript
+/**
+ * Is invoked on an event.
+ */
+exports.onEvent = async (args) => {
+    // args => s. https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+
+    // s. https://code.visualstudio.com/api/references/vscode-api
+    const vscode = args.require('vscode');
+
+    switch (args.event) {
+        case 'on.command':
+                // is invoked, when the web view has
+                // been post a (command) message
+                if ('hello_from_webview_command' === args.data.command) {
+                    // this has been send from
+                    // 'ego_on_loaded()' function
+                    // in 'my_vuetify_app.vue'
+
+                    vscode.window.showInformationMessage(
+                        'From "app.vue": ' + JSON.stringify(args.data.data, null, 2)
+                    );
+
+                    // send this back to 'my_vuetify_app.ejs'
+                    await args.post('hello_back_from_extension', {
+                        'message': 'Hello, Otto!'
+                    });
+                }
+            }
+            break;
+    }
+};
+
+
+/**
+ * This returns the title, which is displayed in the tab
+ * of the web view.
+ */
+exports.getTitle = (args) => {
+    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+
+    return "My Vuetify app";
+};
+
+/**
+ * This returns the Vue content for the body.
+ */
+exports.getHtml = (args) => {
+    // args => https://egodigital.github.io/vscode-powertools/api/interfaces/_contracts_.appeventscriptarguments.html
+
+    return args.readTextFile(
+        'my_vuetify_app.vue'
+    );
+};
+```
+
+Then setup a `my_vuetify_app.vue` file, in the same directory as the code-behind script:
+
+```vue
+<template>
+    <v-container fluid>
+        <h1>My Vuetify app</h1>
+
+        <pre class="ego-test">{{ last_message_from_js_file }}</pre>
+    </v-container>
+</template>
+
+<script>
+
+// the page searches for a 'PAGE' variable or constant
+// which contains an object, which works the some way as described
+// here: https://vuejs.org/v2/guide/instance.html
+const PAGE = {
+    data: function() {
+        return {
+            last_message_from_js_file: 'n.a.',
+        };
+    },    
+
+    methods: {
+        // this is a special hook, used by the extension
+        // to receive message from code-behind (.js file), which
+        // directly connected to Visual Studio Code instance
+        onCommand(command, data) {
+            // command => The name of the command
+            //            from 'onEvent' function in '.js' file
+            // data    => The (optional) data
+            //            from 'onEvent' function in '.js' file
+
+            this.last_message_from_js_file =
+                'From "my_vuetify_app.js": ' + JSON.stringify([command, data], null, 2);
+        },
+    },
+};
+
+</script>
+
+<style>
+
+#ego-test {
+    color: #ffffff;
+    background-color: red;
+    font-weight: bold;
+}
+
+</style>
+````
