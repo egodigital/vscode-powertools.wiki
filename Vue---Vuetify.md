@@ -165,15 +165,15 @@ const PAGE = {
 
 #### Build-in Vue methods
 
-##### log( msg )
+##### $log( msg )
 
 Logs a message.
 
-##### openUrl( url, text )
+##### $openUrl( url, text )
 
 Asks the user in Visual Studio Code, if an external URL should be opened.
 
-##### post( command, data )
+##### $post( command, data )
 
 Posts a command with (optional) data from the web view to the app (script).
 
