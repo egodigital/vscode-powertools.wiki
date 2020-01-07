@@ -2,7 +2,7 @@ Apps are [Node.js based scripts](https://nodejs.org/), which are running with a 
 
 They can be run for a workspace or globally for an user.
 
-You can use one of the following frameworks to realize an UI:
+You are able to use one of the following frameworks to realize an UI:
 * [Vue with Vuetify](Vue%20%2F%20Vuetify) (recommended)
 * [MD Bootstrap Free](https://mdbootstrap.com/docs/jquery/) and [jQuery 3](http://youmightnotneedjquery.com/)
 
