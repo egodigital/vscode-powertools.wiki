@@ -53,8 +53,9 @@ exports.onEvent = async (args) => {
 
     switch (args.event) {
         case 'on.command':
-                // is invoked, when the web view has
-                // been post a (command) message
+            // is invoked, when the web view has
+            // been post a (command) message
+            {
                 if ('hello_from_webview_command' === args.data.command) {
                     // this has been send from
                     // 'mounted()' hook
