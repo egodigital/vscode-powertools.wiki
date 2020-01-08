@@ -5,6 +5,8 @@ A repository with code examples can be found at [vscode-powertools-samples](http
 * [Apps](Apps)
   * [Global apps](Apps#global-apps)
   * [Workspace apps](Apps#workspace-apps)
+    * [Vue / Vuetify](Vue%20%2F%20Vuetify)
+      * [Workspace apps](Vue%20%2F%20Vuetify#workspace-apps)
   * [App stores](Apps#app-stores)
 * [Buttons](Buttons)
 * [Commands](Commands)
