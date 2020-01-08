@@ -47,10 +47,10 @@ exports.onEvent = async (args) => {
                     // in 'my_vuetify_app.vue'
 
                     vscode.window.showInformationMessage(
-                        'From "app.vue": ' + JSON.stringify(args.data.data, null, 2)
+                        'From "my_vuetify_app.vue": ' + JSON.stringify(args.data.data, null, 2)
                     );
 
-                    // send this back to 'my_vuetify_app.ejs'
+                    // send this back to 'my_vuetify_app.vue'
                     await args.post('hello_back_from_extension', {
                         'message': 'Hello, Otto!'
                     });
