@@ -4,7 +4,7 @@ They can be run for a workspace or globally for an user.
 
 You are able to use one of the following frameworks to realize an UI:
 * [Vue with Vuetify](Vue%20%2F%20Vuetify) (recommended)
-* [MD Bootstrap Free](https://mdbootstrap.com/docs/jquery/) and [jQuery 3](http://youmightnotneedjquery.com/)
+* [MD Bootstrap Free](https://mdbootstrap.com/docs/jquery/) and [jQuery 3](https://github.com/nefe/You-Dont-Need-jQuery)
 
 ## Global apps
 
@@ -51,7 +51,7 @@ Press `F1`, select `Power Tools: Apps` and choose the command `Install App ...` 
 
 Instead of creating a global app, you are also able to define an app only for a workspace.
 
-If you prefer [Vue](https://vuetifyjs.com/), instead of [MD Bootstrap](https://mdbootstrap.com/) with [jQuery](http://youmightnotneedjquery.com/), have a look at the [Vue / Vuetify](Vue%20%2F%20Vuetify#workspace-apps) page.
+If you prefer [Vue](https://vuetifyjs.com/), instead of [MD Bootstrap](https://mdbootstrap.com/) with [jQuery](https://github.com/nefe/You-Dont-Need-jQuery), have a look at the [Vue / Vuetify](Vue%20%2F%20Vuetify#workspace-apps) page.
 
 Create an `apps` section to the `settings.json` file in the `.vscode` sub folder of your workspace and add one or more entry:
 
