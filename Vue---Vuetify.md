@@ -1,4 +1,4 @@
-Instead of creating [apps](Apps) with [MD Bootstrap](https://mdbootstrap.com/) and [jQuery](http://youmightnotneedjquery.com/), you can also implement them in [Vue](https://vuejs.org/) and [Vuetify](https://vuetifyjs.com/).
+Instead of creating [apps](Apps) with [MD Bootstrap](https://mdbootstrap.com/) and [jQuery](https://github.com/nefe/You-Dont-Need-jQuery), you can also implement them in [Vue](https://vuejs.org/) and [Vuetify](https://vuetifyjs.com/).
 
 ## Global apps
 
