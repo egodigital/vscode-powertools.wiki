@@ -548,7 +548,7 @@ If you would like to define [key bindings](https://code.visualstudio.com/docs/ge
 
 ## Generate TypeScript Code
 
-Generates [TypeScript](https://www.typescriptlang.org/) code from JSON or JavaScript (this command is only available, if you have an active, opened JSON or JavaScript editor).
+Generates [TypeScript](https://www.typescriptlang.org/) code from JSON, JavaScript or YAML (this command is only available, if you have an active, opened JSON, JavaScript or YAML editor).
 
 ![demo-tools3.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-tools3.gif)
 
