@@ -90,7 +90,9 @@ Then setup a `my_vuetify_app.vue` file, in the same directory as the code-behind
     <v-container fluid>
         <h1>My Vuetify app</h1>
 
-        <pre id="ego-test">{{ last_message_from_js_file }}</pre>
+        <pre id="ego-test">
+            <span>{{ last_message_from_js_file }}</span>
+        </pre>
     </v-container>
 </template>
 
@@ -135,10 +137,13 @@ const PAGE = {
 
 <style>
 
+/* SCSS */
 #ego-test {
-    color: #ffffff;
-    background-color: red;
-    font-weight: bold;
+    span {
+        color: #ffffff;
+        background-color: red;
+        font-weight: bold;
+    }
 }
 
 </style>
