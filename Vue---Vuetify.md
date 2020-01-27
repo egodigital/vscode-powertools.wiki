@@ -136,6 +136,7 @@ const PAGE = {
 </script>
 
 <style lang="scss">
+
 #ego-test {
     span {
         color: #ffffff;
@@ -143,6 +144,7 @@ const PAGE = {
         font-weight: bold;
     }
 }
+
 </style>
 ````
 
