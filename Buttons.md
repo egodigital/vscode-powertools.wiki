@@ -101,7 +101,7 @@ Runs a shell command.
         "buttons": [
             {
                 "text": "Run 'npm install'",
-                "tooltip": "Runs ''npm install' from '${workspaceRoot}'",
+                "tooltip": "Runs 'npm install' from '${workspaceRoot}'",
                 "action": {
                     "type": "shell",
                     "command": "npm install"
