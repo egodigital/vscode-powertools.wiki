@@ -73,7 +73,7 @@ Runs a [Node.js](https://nodejs.org/) based script file.
         "buttons": [
             {
                 "text": "Click me!",
-                "description": "You run an awesome script by clicking that button!",
+                "tooltip": "You run an awesome script by clicking that button!",
                 "action": {
                     "type": "script",
                     "script": "my_button.js"
