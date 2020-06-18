@@ -61,7 +61,7 @@ exports.execute = async (args) => {
 
 | Name | Description | Required? | 
 | ---- | ----------- | :-------: |
-| `type` | The type. Current supports: `script` and `shell`. Default: `shell` | no |
+| `type` | The type. Current supports: `command`, `script` and `shell`. Default: `shell` | no |
 
 #### Scripts
 
