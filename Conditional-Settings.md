@@ -1,6 +1,6 @@
-Many settings support an `if` property, which, when defined, executes (JavaScript) code to check if a condition matches or not.
+Many settings support an `if` property, which, when defined, executes (JavaScript) code to check if a condition matches or not, and decides if the underlying entry should be handled (or is available).
 
-The following example, runs an `npm install` on [startup](Startups), only if `node_modules` folder does not exist.
+The following example, runs a `npm install` on [startup](Startups), only if `node_modules` folder does not exist.
 
 ```json
 {
