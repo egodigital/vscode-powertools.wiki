@@ -12,7 +12,7 @@ You are able to use one of the following frameworks to realize an UI:
 
 To create a global app, press `F1`, select `Power Tools: Apps` and choose the command `Create App ...`.
 
-Then enter the name and description for your app and the extension will create a folder inside your user home directory (`${homeDir}/.vscode-powertools/${appName}`) with a boilerplate, with which you can start.
+Then enter the name and description for your app and the extension will create a folder inside your user home directory (`${homeDir}/.vscode-powertools/.apps/${appName}`) with a boilerplate, with which you can start.
 
 ![demo-apps1.gif](https://raw.githubusercontent.com/egodigital/vscode-powertools/master/img/demo-apps1.gif)
 
