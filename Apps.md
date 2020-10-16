@@ -225,6 +225,7 @@ Now you should be able to open the app by pressing `F1`, selecting `Power Tools:
 | `options` | Options for the script, which will be available in all `options` properties of all event methods, defined in `.js` file (code-behind). | no |
 | `platforms` | A list of one or more platform IDs, where the button should be available on. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) | no |
 | `script`<sup>1</sup> | The path to the script that should be invoked. Relative paths will be mapped to the `.vscode` sub folder of the workspace or the `.vscode-powertools` sub folder inside the current user's home directory. | yes |
+| `vue` | Use [Vuetify](https://vuetifyjs.com/en/) instead of [MD Bootstrap](https://mdbootstrap.com/) or not. Default: `(false)` | no |
 
 <sup>1 supports [placeholders](Values)</sup>
 
