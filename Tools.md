@@ -60,6 +60,22 @@ Converts a value to a Base64 string.
 $base64("mkloubert:P@ssword123!")
 ```
 
+#### $bcrypt(val, saltOrRounds?)
+
+Handles a value as string and hashes with [bcrypt](https://en.wikipedia.org/wiki/Bcrypt).
+
+```javascript
+$bcrypt("MyP@ssword123!", 10)
+```
+
+#### $bcryptcomp(val, hash)
+
+Handles a value and a hash as strings and checks, with [bcrypt](https://en.wikipedia.org/wiki/Bcrypt), if they match.
+
+```javascript
+$bcryptcomp("MyP@ssword123!", "$2a$10$JemKONAF8YtWJR88jIh52O7a2011ntsCJCzUwMC.hMIbQb1jylLs.")
+```
+
 #### $beautify()
 
 Beautifies the code in the active editor and opens the result in a new one.
